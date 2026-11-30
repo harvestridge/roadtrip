@@ -1,0 +1,11 @@
+{
+ "trips": [
+  {
+   "id": "spring-break-27",
+   "name": "Spring Break '27 Southern Loop",
+   "file": "spring-break-27.trip.json",
+   "start": "2027-03-17",
+   "end": "2027-03-29"
+  }
+ ]
+}
