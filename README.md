@@ -2,7 +2,7 @@
 
 A phone web app for family road trips with the camper: a moving map, the next stop, tonight's camp, a trip clock, and National Weather Service weather. Each trip is its own data file, so a new trip means a new file, not a new app.
 
-Live at **https://harvestridge.github.io/farm-apps/roadtrip/** once this folder is uploaded to the `farm-apps` repo.
+Live at **https://harvestridge.github.io/roadtrip/** (repo `harvestridge/roadtrip`, GitHub Pages from the `main` branch, root folder).
 
 ## Install on the iPhone
 
@@ -17,7 +17,8 @@ To try it before the trip: Menu → **Simulate a drive**. It plays a fake GPS al
 
 ## Screens
 
-- **Drive**: the map (Follow / Day / Loop / heading-up / bigger map buttons), next stop with miles and ETA, tonight's camp (miles, time, hookups, sunset, phone, booking notes), a compact trip clock, current weather and the day's heads-up.
+- **Drive**: the map (Follow / Day / Loop / Radar / Layers / bigger map buttons), next stop with miles and ETA, tonight's camp (miles, time, hookups, sunset, phone, booking notes), a compact trip clock, current weather and the day's heads-up.
+- **Map layers** (the stacked-squares button): street map when there's signal, weather radar (NWS NEXRAD mosaic via Iowa State's Mesonet, refreshed every 5 minutes) with an optional 50-minute loop, and heading-up. With no signal the map falls back to the offline state outlines and route lines.
 - **Day**: pick any day. Schedule, heads-up, stops along the way, meals, coffee stop, sun and moon, camp. "Drive this day now" overrides today's date for the rest of the day.
 - **Weather**: where you are and tonight's camp, from api.weather.gov: current conditions, alerts, a 12-hour chart (temperature, rain chance, wind) and the next few forecast periods. The last forecast stays on the phone for no-signal stretches.
 - **Trip**: trip clock with miles and wheel time against the plan, miles by day (plan vs GPS), wheel time by day, and a GPX export of the breadcrumb.
@@ -66,9 +67,15 @@ Each **day**: `day, date (YYYY-MM-DD), dow, title, from, to, phase, tow_miles, t
 - `heads_up`, `meals {breakfast, lunch, dinner}`, `coffee {name, town, note}`, `sun {sunset, sunrise_next, tzabbr, moon}`.
 - Optional `road`: `interstate`, `two_lane` or `mixed`. Sets the default ETA speed for the day.
 
+Optional top-level fields: `home_tz` (IANA time zone for day 1, e.g. `America/Detroit`), `vehicle: "car"` (hotel trip with no camper: labels say hotel and driving instead of camp and towing, and the towing-wind warning is off), and `snap_roads: false` (skip road matching, so the trip's route points are never sent to the public routing servers; use it for private trips).
+
+## Road lines
+
+Trip files can carry rough route lines. The first time the app opens a trip with signal, it asks OpenStreetMap routing (the public OSRM servers) for the real road path and saves it on the phone, so it works offline after that. It routes the fastest way through the day's start, stops and end, then pins the route to the trip file's line wherever the route strays more than 4.5 miles from it (12 miles at a waypoint town, so interstate bypasses are fine). This takes about a minute in the background; Menu → Map → Redo road lines runs it again. Road data © OpenStreetMap contributors.
+
 ## How the numbers work
 
-- **Miles left** are measured along the day's route line, then scaled so the full line matches the day's planned `tow_miles` (the route lines are simplified). Short out-and-back detours to town centers are ignored; out-and-backs to a listed stop (like the Carlsbad Caverns road) are kept.
+- **Miles left** are measured along the day's road line. Until the road lines have been fetched, the rough line is scaled to match the day's planned `tow_miles`. Short out-and-back detours to town centers are ignored; out-and-backs to a listed stop (like the Carlsbad Caverns road) are kept.
 - **Miles driven and wheel time** come from GPS while the app is open. If the app was closed while driving, the gap is filled in when it reopens (along the route when possible, straight-line otherwise).
 - **Miles done** on the trip clock uses each earlier day's GPS miles if the app ran for most of that day, and the planned miles otherwise.
 - **Plan vs actual** compares the ETA with the schedule time tagged to that stop or camp, shown in that place's time zone.
