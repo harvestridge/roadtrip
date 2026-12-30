@@ -30,7 +30,8 @@ ETA speed (tap the speed chip, or Menu → ETA speed): **Auto** uses the day's r
 
 ```
 roadtrip/
-  index.html                  the app (HTML, CSS and JS in one file)
+  index.html                  the app page (HTML and CSS)
+  app-1.js, app-2.js, app-3.js   the app code, in three parts loaded in that order
   sw.js                       service worker (offline cache). Bump VERSION when you change files.
   manifest.webmanifest        home-screen app settings
   basemap-us-states.json      offline state outlines (from us-atlas / US Census)
@@ -70,7 +71,7 @@ Each **day**: `day, date (YYYY-MM-DD), dow, title, from, to, phase, tow_miles, t
 
 Optional driving rotation: top-level `drivers` (`[{id, name, role}]`, with `"role": "adult"` for grown-ups; adults chart in a neutral color and are left out of the evenness check) and `driving_rules` (a list of short strings), plus `legs` on each day: `[{to, driver, note}]` in driving order. `to` names a waypoint or stop where the swap happens, and the last leg is `"to": "camp"`. The app measures each leg along the day's road line and gives it that share of the day's `tow_miles` and towing hours (`drive_hours` minus the truck-only share). A leg can carry `mi` to override its miles. Driven time counts only while towing on the day's route, not on truck-only side trips.
 
-Optional top-level fields: `home_tz` (IANA time zone for day 1, e.g. `America/Detroit`), `vehicle: "car"` (hotel trip with no camper: labels say hotel and driving instead of camp and towing, and the towing-wind warning is off), and `snap_roads: false` (skip road matching, so the trip's route points are never sent to the public routing servers; use it for private trips).
+Optional top-level fields: `home_tz` (IANA time zone for day 1, e.g. `America/Detroit`), `vehicle: "cabin"` (no camper, staying in cabins: labels say cabin and driving instead of camp and towing), `vehicle: "car"` (hotel trip with no camper: labels say hotel and driving instead of camp and towing, and the towing-wind warning is off), and `snap_roads: false` (skip road matching, so the trip's route points are never sent to the public routing servers; use it for private trips).
 
 ## Road lines
 
