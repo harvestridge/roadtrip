@@ -1,6 +1,6 @@
 /* Road Trip Map service worker: keeps the app, basemap and trip files on the phone for no-signal driving.
    Bump VERSION whenever you upload changed files so phones pick them up. */
-const VERSION = 'rt-1.3.0';
+const VERSION = 'rt-1.3.1';
 const SHELL = [
   './', './index.html', './app-1.js', './app-2.js', './app-3.js', './manifest.webmanifest', './basemap-us-states.json', './trips/index.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',

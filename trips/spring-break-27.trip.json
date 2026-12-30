@@ -11,6 +11,7 @@
  "home_tz": "America/Detroit",
  "vehicle": "cabin",
  "party": "8 people and Basil, the family mascot: 3 adults, 3 teen boys, 2 thirteen-year-olds and one basil plant; two vehicles, staying in cabins",
+ "itinerary_url": "https://claude.ai/artifact/KKQpgFYrcTdAy65jkxd6sU",
  "towing_speeds_mph": {
   "interstate": 65,
   "two_lane": 57
@@ -2161,5 +2162,5 @@
    ]
   }
  ],
- "notes_for_app": "vehicle 'cabin' = no camper: the app says cabin and driving instead of camp and towing. tow_miles is the day's main route in miles. Itinerary link removed until that page matches this plan."
+ "notes_for_app": "vehicle 'cabin' = no camper: the app says cabin and driving instead of camp and towing. tow_miles is the day's main route in miles."
 }
