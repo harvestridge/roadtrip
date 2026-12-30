@@ -1,425 +1,2165 @@
 {
-  "trip": "Spring Break '27 Southern Loop",
-  "version": 3,
-  "start": "2027-03-24",
-  "end": "2027-04-05",
-  "home": {"name": "Caro, MI", "lat": 43.491, "lon": -83.397},
-  "party": "8 people: 3 adults, 3 teen boys, 2 thirteen-year-olds; two vehicles (truck towing the camper + a car)",
-  "itinerary_url": "https://claude.ai/artifact/KKQpgFYrcTdAy65jkxd6sU",
-  "towing_speeds_mph": {"interstate": 57, "two_lane": 45},
-  "drivers": [
-    {"id": "jon", "name": "Jon", "role": "adult"},
-    {"id": "logan", "name": "Logan"},
-    {"id": "austin", "name": "Austin"},
-    {"id": "xavier", "name": "Xavier"}
-  ],
-  "driving_rules": [
-    "Jon rides shotgun whenever one of the boys is towing.",
-    "Jon hitches, unhitches, parks the rig in tight lots and backs into every site. Whoever drives in stops at the campground gate.",
-    "Jon keeps the big-city loops (Indianapolis, St. Louis, Oklahoma City, Albuquerque), the steep grades (the Carlsbad Caverns road, Cloudcroft down to Alamogordo, San Augustin Pass, Salt River Canyon) and anything in the dark.",
-    "Gusty wind, blowing dust, rain or heavy traffic on a boy's leg: Jon takes it and that boy gets a later one. Reassign the leg in the app so the hours stay even.",
-    "Swap at every fuel stop. Nobody tows much more than 2½ hours at a stretch."
-  ],
-  "routes_file": "spring-break-27.routes.json",
-  "camps": {
-    "pokagon": {"name": "Pokagon State Park", "state": "IN", "lat": 41.708, "lon": -85.022, "elev": 1020, "nights": [1], "kind": "std", "hookups": "Electric sites in Campground 3, the winter loop; heated restroom and a water fill station", "fee": "~$23–30/night plus $16 per out-of-state vehicle to enter", "book": "Indiana DNR: camp.in.gov or 866-622-6746. Check your camper's length (sites run up to about 36 ft)", "notes": "A classic Indiana state park on Lake James, right off I-69 at Angola, about 45 minutes before Fort Wayne. Campground 3 stays open all winter with electric hookups, a heated restroom, and a water fill station, so arrive with the fresh tank already filled from home. It's a quick, quiet overnight: pull in, plug in, and you're on I-69 south by 7 the next morning.", "low": 27, "high": 47, "phone": "260-833-2012", "phone_note": "Park office. Reservations: 866-622-6746"},
-    "meramec": {"name": "Meramec State Park", "state": "MO", "lat": 38.211, "lon": -91.1, "elev": 700, "nights": [2], "hookups": "Electric / electric+water (50-amp sites available)", "fee": "~$25–35/night", "book": "Missouri State Parks (mostateparks.com), open now", "notes": "Open year-round. In March, showers aren't open yet and water is at the frost-free spigot by the dump station, so fill your fresh tank before you arrive. Weekday stay, so no 2-night weekend minimum.", "low": 36, "high": 60, "phone": "573-468-6072", "phone_note": "Park office. Reservations: 877-422-6766"},
-    "doris": {"name": "Doris Campground, Wichita Mountains WR", "state": "OK", "lat": 34.7178, "lon": -98.647, "elev": 1650, "nights": [3], "hookups": "23 electric sites (30-amp); showers", "fee": "~$30/night + rec.gov fee", "book": "Recreation.gov, reservation only, open now", "notes": "Bison and longhorns wander right through camp. Take an outer-loop electric site; most are back-in. No cell service on site.", "low": 41, "high": 67, "phone": "580-429-3222", "phone_note": "Refuge visitor center. No cell service in camp"},
-    "oliverlee": {"name": "Oliver Lee Memorial State Park", "state": "NM", "lat": 32.7474, "lon": -105.9147, "elev": 4400, "nights": [5], "hookups": "15 water + electric sites (30-amp); showers", "fee": "~$20–30/night (NM non-resident)", "book": "NM State Parks / ReserveAmerica, 6-month window, open now", "notes": "Only 16 hookup sites, so book this one first. Dog Canyon trail starts in camp and you can see the white dunes from your site. Entrance construction was slated to finish Sept 2026.", "low": 40, "high": 72, "phone": "575-437-8284", "phone_note": "Park office"},
-    "cityofrocks": {"name": "City of Rocks State Park", "state": "NM", "lat": 32.5874, "lon": -107.974, "elev": 5200, "nights": [6], "kind": "offgrid", "hookups": "Off-grid: a developed dry site tucked in the rocks (no hookups); vault toilets, water spigots nearby", "fee": "~$20/night (NM non-resident developed site)", "book": "NM State Parks / ReserveAmerica, 6-month window, open now. Pick a dry site that fits your rig length", "notes": "Your off-grid night. The dry sites are the magic ones, wedged between 40-ft volcanic spires with your own rock walls for kids to scramble. Your battery and fresh tank carry you; the camper's furnace runs on propane. Dark-sky park with an on-site observatory (star parties on select nights), and this week the moon doesn't rise until after 2 AM, so the Milky Way should be out.", "low": 33, "high": 68, "phone": "575-536-2800", "phone_note": "Park office"},
-    "willcoxkoa": {"name": "Willcox Wine Country KOA Holiday", "state": "AZ", "lat": 32.268, "lon": -109.846, "elev": 4180, "nights": [7, 8], "kind": "pool", "hookups": "Full hookups, 30/50-amp; long pull-throughs; heated pool and hot tub; showers, laundry", "fee": "~$60–70/night", "book": "KOA.com or call 520-384-3212, open all year", "notes": "Two nights here, so you set up once. It's your reset after the off-grid night: dump the tanks, refill water, run laundry, and take long showers. The heated pool and hot tub are open all year, and the camp store scoops Blue Bell ice cream. The on-site Roadrunner Kafe serves breakfast, lunch and dinner and delivers to your site, though one fall 2026 review found it closed, so confirm when you book. It's right off I-10 at exit 340, 39 miles from the Chiricahua visitor center, and Day 9's route north through Safford starts 15 minutes east. The park sits between the interstate and a truck stop, so ask for a site on the far side and pack earplugs.", "low": 35, "high": 71, "phone": "520-384-3212", "phone_note": "Campground office"},
-    "grantskoa": {"name": "Grants KOA Journey", "state": "NM", "lat": 35.1452, "lon": -107.8738, "elev": 6460, "nights": [9], "kind": "std", "hookups": "Full hookups; pull-throughs up to 85 ft; showers, laundry", "fee": "~$65–75/night", "book": "KOA.com, anytime (open all year)", "notes": "The camp kitchen delivers dinner to your site from 5 to 7 PM (pizza, smoked meats, pie), and breakfast is a free pancake breakfast. The gift shop carries local Acoma and Navajo pottery. Grants is about an hour past Gallup, which takes that hour off Day 10. At 6,460 ft it's still the coldest night of the trip, so unhook the water hose.", "low": 24, "high": 59, "phone": "505-287-4376", "phone_note": "Office; text this number if arriving after hours"},
-    "campmicasa": {"name": "Camp Mi Casa on the Route RV Park", "state": "MO", "lat": 37.1735, "lon": -94.3768, "elev": 1000, "nights": [11], "hookups": "Full hookups, 30/50-amp; 25 long pull-throughs; showers, laundry", "fee": "~$40–45/night", "book": "Camp Mi Casa website or phone, anytime", "notes": "An owner-run park right on Historic Route 66, next door to the 66 Drive-In Theatre and 3 miles from Carthage's courthouse square. Long gravel pull-throughs with paver patios mean you don't have to unhitch, and reviewers keep calling the bathhouse and laundry spotless. It's nicer and cheaper than the Joplin KOA.", "low": 41, "high": 61, "phone": "417-358-7829", "phone_note": "Campground office"},
-    "terrehaute": {"name": "Terre Haute Campground", "state": "IN", "lat": 39.4264, "lon": -87.3264, "elev": 560, "nights": [12], "kind": "std", "hookups": "Full hookups, 30/50-amp; big-rig friendly; showers, laundry", "fee": "~$45–70/night", "book": "Kiefer Campgrounds: book online or call 217-342-1111, open all year", "notes": "A family-owned campground (it used to be the Terre Haute KOA) about 3 miles off I-70 at exit 11, with a playground, a game room with a fireplace, and two resident burros the kids can visit. The pool and some activities are seasonal. The way in goes through two roundabouts and a nearby state road was rerouted, so follow the campground's own directions. It's a good Sunday-night stop that turns the last day into an easy run home.", "low": 37, "high": 59, "phone": "812-917-5671", "phone_note": "Campground office. Kiefer Campgrounds booking: 217-342-1111"},
-    "carlsbadrv": {"name": "Carlsbad RV Park & Campground", "state": "NM", "lat": 32.3677, "lon": -104.2347, "elev": 3150, "nights": [4], "kind": "pool", "hookups": "Full hookups, 30/50-amp; indoor heated pool; showers, laundry", "fee": "~$50–65/night", "book": "carlsbadrvpark.com or phone, anytime (open all year)", "notes": "An indoor heated pool that's open year-round, plus a game room, playground, new bathhouses and a camp store with ice cream. There's no hot tub. It's on the south side of Carlsbad, about 20 minutes from the cavern road instead of 45, so Day 5 starts easier. Dump your tanks here on the way out: the next sewer hookup is Willcox on night 7.", "low": 41, "high": 75, "phone": "575-885-6333", "phone_note": "Campground office (toll-free 888-878-7275)"},
-    "bigtexan": {"name": "Big Texan RV Ranch", "state": "TX", "lat": 35.1945, "lon": -101.7711, "elev": 3600, "nights": [10], "kind": "pool", "hookups": "Full hookups; long pull-throughs; indoor pool, hot tub, sauna; showers, laundry", "fee": "~$55–70/night", "book": "bigtexan.com or phone. Call ahead, it fills up", "notes": "A 40-ft heated indoor pool that's open year-round (pool hours end at 7 PM), plus a hot tub and sauna (the hot tub may be adults-only) and a playground next to the pool. A free shuttle runs to the Big Texan Steak Ranch next door, home of the 72-oz steak challenge. Right off I-40 at exit 74, so expect some train and highway noise.", "low": 35, "high": 65, "phone": "806-373-4962", "phone_note": "RV Ranch office, 8 AM–8 PM (toll-free 866-244-7447)"}
-  },
-  "days": [
+ "trip": "Spring Break '27 Southern Loop",
+ "version": 4,
+ "start": "2027-03-24",
+ "end": "2027-04-05",
+ "home": {
+  "name": "Caro, MI",
+  "lat": 43.491,
+  "lon": -83.397
+ },
+ "home_tz": "America/Detroit",
+ "vehicle": "cabin",
+ "party": "8 people and Basil, the family mascot: 3 adults, 3 teen boys, 2 thirteen-year-olds and one basil plant; two vehicles, staying in cabins",
+ "towing_speeds_mph": {
+  "interstate": 65,
+  "two_lane": 57
+ },
+ "drivers": [
   {
-    "day": 1,
-    "date": "2027-03-24",
-    "dow": "Wed",
-    "title": "After school: a head start into Indiana",
-    "from": "Caro, MI",
-    "to": "Pokagon State Park, IN",
-    "tz": null,
-    "phase": "out",
-    "tow_miles": 186,
-    "truck_miles": 0,
-    "drive_hours": 3.5,
-    "clock_change": null,
-    "odometer_end": 186,
-    "camp": "pokagon",
-    "waypoints": [{"name": "Caro", "lat": 43.491, "lon": -83.397}, {"name": "Flint", "lat": 43.0125, "lon": -83.6875}, {"name": "Lansing", "lat": 42.7325, "lon": -84.5555}, {"name": "Marshall", "lat": 42.272, "lon": -84.963}, {"name": "Coldwater", "lat": 41.94, "lon": -85.0}, {"name": "Pokagon SP", "lat": 41.708, "lon": -85.022}],
-    "stops": [],
-    "schedule": [{"time": "3:45 PM ET", "what": "Roll out after school: M-15 south to I-69 at Davison, then I-69 west and south."}, {"time": "6:00 PM", "what": "Marshall: coffee for the adults at Biggby on W Michigan Ave (I-69 exit 36), and subs from the cooler for dinner.", "at": "Marshall"}, {"time": "7:15 PM", "what": "Pokagon State Park, just off I-69 at Angola, Indiana. Pull into Campground 3, plug in, and lights out early. Sunset is at 7:56.", "at": "camp"}],
-    "heads_up": "Pokagon's winter loop has electric and a heated restroom but only a water fill station, so fill the fresh tank at home. Indiana charges $16 per out-of-state vehicle to enter, so it's $32 for the truck and the car. Tonight dips below freezing, so stow the hose.",
-    "meals": {"breakfast": "Breakfast at home", "lunch": "Lunch at school or home", "dinner": "Sub sandwiches packed at home, eaten on the road"},
-    "coffee": {"name": "Biggby Coffee", "town": "Marshall, MI", "note": "W Michigan Ave, I-69 exit 36"},
-    "sun": {"sunset": "7:56 PM", "sunrise_next": "7:35 AM", "tzabbr": "EDT", "moon": 16.1},
-    "road": "interstate",
-    "legs": [
-      {"to": "Marshall", "driver": "jon", "note": "First tow of the trip: M-15, then I-69 through Flint at rush hour."},
-      {"to": "camp", "driver": "logan", "note": "Easy I-69 into Indiana. Jon backs it into the site."}
-    ]
+   "id": "jon",
+   "name": "Jon",
+   "role": "adult"
   },
   {
-    "day": 2,
-    "date": "2027-03-25",
-    "dow": "Thu",
-    "title": "Indiana to the Ozarks",
-    "from": "Pokagon State Park, IN",
-    "to": "Meramec State Park, MO",
-    "tz": null,
-    "phase": "out",
-    "tow_miles": 470,
-    "truck_miles": 0,
-    "drive_hours": 8.5,
-    "clock_change": "+1 h (Central)",
-    "odometer_end": 656,
-    "camp": "meramec",
-    "waypoints": [{"name": "Pokagon SP", "lat": 41.708, "lon": -85.022}, {"name": "Fort Wayne", "lat": 41.0793, "lon": -85.1394}, {"name": "Marion", "lat": 40.558, "lon": -85.659}, {"name": "Indianapolis", "lat": 39.7684, "lon": -86.1581}, {"name": "Terre Haute", "lat": 39.4667, "lon": -87.4139}, {"name": "Effingham", "lat": 39.12, "lon": -88.5434}, {"name": "Vandalia", "lat": 38.96, "lon": -89.09}, {"name": "St. Louis", "lat": 38.627, "lon": -90.1994}, {"name": "Pacific", "lat": 38.48, "lon": -90.74}, {"name": "Meramec SP", "lat": 38.211, "lon": -91.1}],
-    "stops": [{"name": "Fort Harrison State Park — picnic lunch", "lat": 39.8684, "lon": -86.0193, "kind": "food"}, {"name": "Mississippi River crossing — first look at the Gateway Arch", "lat": 38.62, "lon": -90.18, "kind": "view"}],
-    "schedule": [{"time": "7:00 AM ET", "what": "Breakfast burritos from the oven, then south on I-69."}, {"time": "7:50 AM", "what": "Fort Wayne: fuel, plus coffee for the adults at Mocha Lounge on E Dupont Rd (I-69 exit 316).", "at": "Fort Wayne"}, {"time": "10:30 AM", "what": "Indianapolis: picnic lunch in the woods at Fort Harrison State Park on the northeast side (I-465 exit 42, then north on Post Road to the gate at 59th St). Then I-465 around to I-70 west.", "at": "Fort Harrison State Park"}, {"time": "2:45 PM CT", "what": "Cross the Mississippi into St. Louis. The Arch is right off your shoulder; you'll cross it again on Day 12.", "at": "St. Louis"}, {"time": "3:45 PM", "what": "Meramec State Park (I-44 exit 226). Set up, smash burgers on the stone, and a short walk before the 7:20 PM sunset.", "at": "camp"}],
-    "heads_up": "With the head start, today is about 8½ hours of towing instead of nearly 12. You still gain an hour at the Illinois line. Swap drivers at Fort Wayne and at the last I-69 exit before I-465. Fort Harrison charges Indiana's out-of-state gate fee again, about $16 per vehicle.",
-    "meals": {"breakfast": "Breakfast burritos, heated in the camper oven at Pokagon", "lunch": "Sandwich kits, picnic at Fort Harrison State Park", "dinner": "Smash burgers"},
-    "coffee": {"name": "Mocha Lounge", "town": "Fort Wayne, IN", "note": "E Dupont Rd, I-69 exit 316"},
-    "sun": {"sunset": "7:20 PM", "sunrise_next": "6:59 AM", "tzabbr": "CDT", "moon": 17.0},
-    "road": "interstate",
-    "legs": [
-      {"to": "Fort Wayne", "driver": "logan", "note": "Morning I-69. Fuel and coffee at Fort Wayne."},
-      {"to": "Fort Harrison State Park", "driver": "xavier", "note": "I-69 to lunch. Swap at the last exit before I-465, and Jon drives the short hop on I-465 to the park."},
-      {"to": "Terre Haute", "driver": "jon", "note": "Around Indianapolis on I-465, then I-70 west. Quick swap at a Terre Haute fuel stop."},
-      {"to": "Vandalia", "driver": "austin", "note": "Open I-70 across Illinois. Quick swap at a Vandalia exit."},
-      {"to": "camp", "driver": "jon", "note": "Through St. Louis and across the Mississippi, then I-44 to camp."}
-    ]
+   "id": "logan",
+   "name": "Logan"
   },
   {
-    "day": 3,
-    "date": "2027-03-26",
-    "dow": "Fri",
-    "title": "Across the Ozarks to the buffalo refuge",
-    "from": "Meramec SP, MO",
-    "to": "Wichita Mountains Wildlife Refuge, OK",
-    "tz": null,
-    "phase": "out",
-    "tow_miles": 525,
-    "truck_miles": 0,
-    "drive_hours": 9.25,
-    "clock_change": null,
-    "odometer_end": 1181,
-    "camp": "doris",
-    "waypoints": [{"name": "Meramec SP", "lat": 38.211, "lon": -91.1}, {"name": "Rolla", "lat": 37.95, "lon": -91.77}, {"name": "Lebanon", "lat": 37.68, "lon": -92.66}, {"name": "Springfield", "lat": 37.21, "lon": -93.29}, {"name": "Joplin", "lat": 37.08, "lon": -94.51}, {"name": "Miami", "lat": 36.87, "lon": -94.88}, {"name": "Vinita", "lat": 36.638, "lon": -95.154}, {"name": "Tulsa", "lat": 36.154, "lon": -95.993}, {"name": "Stroud", "lat": 35.75, "lon": -96.66}, {"name": "Chandler", "lat": 35.7, "lon": -96.88}, {"name": "Oklahoma City", "lat": 35.4676, "lon": -97.5164}, {"name": "Chickasha", "lat": 35.05, "lon": -97.94}, {"name": "Lawton", "lat": 34.6, "lon": -98.39}, {"name": "Doris CG", "lat": 34.7178, "lon": -98.647}],
-    "stops": [{"name": "Blue Whale of Catoosa — picnic lunch", "lat": 36.1934, "lon": -95.7327, "kind": "food"}],
-    "schedule": [{"time": "7:00 AM", "what": "I-44 west across the Ozarks."}, {"time": "9:30 AM", "what": "Springfield: coffee at Echelon Coffee, right off I-44 at exit 80.", "at": "Springfield"}, {"time": "12:30 PM", "what": "Blue Whale of Catoosa: picnic lunch beside the grinning 1972 Route 66 whale and its pond, just off the end of the Will Rogers Turnpike. It's free, with picnic tables, restrooms in the new visitor center, and a big lot that fits the camper. Fuel up at the Vinita swap beforehand so you can roll straight through Tulsa after.", "at": "Blue Whale of Catoosa"}, {"time": "1:15 PM", "what": "Through Tulsa, then the Turner Turnpike to Oklahoma City and the H.E. Bailey Turnpike south to Lawton."}, {"time": "5:30 PM", "what": "Doris Campground. Bison and longhorns wander through camp. Evening drive to Prairie Dog Town.", "at": "camp"}],
-    "heads_up": "Doris Campground has no cell service. Download offline maps for Days 3–4 before you leave Meramec.",
-    "meals": {"breakfast": "Hot oatmeal with a toppings bar (brown sugar, berries, raisins, nuts) and hard-boiled eggs", "lunch": "Turkey and ham wraps, chips, and fruit at the Blue Whale", "dinner": "Pulled pork sandwiches and slaw (freezer)"},
-    "coffee": {"name": "Echelon Coffee", "town": "Springfield, MO", "note": "N Glenstone Ave, I-44 exit 80"},
-    "sun": {"sunset": "7:50 PM", "sunrise_next": "7:28 AM", "tzabbr": "CDT", "moon": 17.9},
-    "road": "interstate",
-    "legs": [
-      {"to": "Springfield", "driver": "austin", "note": "I-44 over the Ozark hills to the coffee stop."},
-      {"to": "Vinita", "driver": "xavier", "note": "I-44 into Oklahoma and onto the Will Rogers Turnpike. Fuel and a quick swap at Vinita."},
-      {"to": "Stroud", "driver": "logan", "note": "Lunch at the Blue Whale, then through Tulsa and onto the Turner Turnpike. Quick swap at Stroud."},
-      {"to": "camp", "driver": "jon", "note": "Oklahoma City, the H.E. Bailey Turnpike, Lawton and the refuge roads into camp."}
-    ]
+   "id": "austin",
+   "name": "Austin"
   },
   {
-    "day": 4,
-    "date": "2027-03-27",
-    "dow": "Sat",
-    "title": "Bison sunrise, then west to Carlsbad",
-    "from": "Wichita Mountains, OK",
-    "to": "Carlsbad RV Park & Campground, NM",
-    "tz": null,
-    "phase": "out",
-    "tow_miles": 460,
-    "truck_miles": 0,
-    "drive_hours": 9.0,
-    "clock_change": "+1 h (Mountain)",
-    "odometer_end": 1641,
-    "camp": "carlsbadrv",
-    "waypoints": [{"name": "Doris CG", "lat": 34.7178, "lon": -98.647}, {"name": "Cache", "lat": 34.63, "lon": -98.63}, {"name": "Snyder", "lat": 34.66, "lon": -98.95}, {"name": "Altus", "lat": 34.638, "lon": -99.334}, {"name": "Childress", "lat": 34.426, "lon": -100.204}, {"name": "Paducah", "lat": 34.012, "lon": -100.302}, {"name": "Guthrie", "lat": 33.62, "lon": -100.32}, {"name": "Dickens", "lat": 33.62, "lon": -100.84}, {"name": "Crosbyton", "lat": 33.66, "lon": -101.24}, {"name": "Lubbock", "lat": 33.578, "lon": -101.855}, {"name": "Brownfield", "lat": 33.18, "lon": -102.27}, {"name": "Seminole", "lat": 32.72, "lon": -102.645}, {"name": "Hobbs", "lat": 32.7, "lon": -103.136}, {"name": "Carlsbad RV Park", "lat": 32.3677, "lon": -104.2347}],
-    "stops": [{"name": "Mount Scott & Prairie Dog Town (truck only)", "lat": 34.744, "lon": -98.53, "kind": "nature"}, {"name": "Silver Falls Park — picnic lunch", "lat": 33.6661, "lon": -101.1597, "kind": "food"}],
-    "schedule": [{"time": "7:30 AM", "what": "Sunrise wildlife drive with the truck only: bison, elk, longhorn, and the Mount Scott summit road. Coffee at Cobblescones in Medicine Park, just outside the east gate (opens at 7)."}, {"time": "9:00 AM", "what": "Breakfast sandwiches warm from the oven, then hitch up and head west through Altus on two-lane US highways."}, {"time": "11:45 AM", "what": "Childress: fuel and a snack. Lunch is at Silver Falls this afternoon.", "at": "Childress"}, {"time": "2:15 PM", "what": "Silver Falls Park, just east of Crosbyton on US-82: picnic lunch at the largest roadside park in Texas, tucked into Blanco Canyon on the White River. Shaded tables, restrooms, and a short trail to the falls, which only run after rain. It's on the south side of the highway, a left turn heading west.", "at": "Silver Falls Park"}, {"time": "3:45 PM CT", "what": "Lubbock: fuel and stretch.", "at": "Lubbock"}, {"time": "6:15 PM MT", "what": "Carlsbad RV Park & Campground. You gain an hour at the New Mexico line. Swim in the indoor heated pool while the stone heats up for chicken fajitas.", "at": "camp"}],
-    "heads_up": "Wind is the big spring hazard on the Texas Panhandle and in eastern New Mexico. On red-flag days, keep the awning in and slow down when crosswinds hit. Lunch runs late today, about 2:15 at Silver Falls, so keep the snack bin within reach.",
-    "meals": {"breakfast": "Bagel and English muffin breakfast sandwiches, reheated in the oven", "lunch": "Pasta salad and sandwiches at Silver Falls (snacks at Childress)", "dinner": "Chicken fajitas"},
-    "coffee": {"name": "Cobblescones Coffee & Pastry", "town": "Medicine Park, OK", "note": "truck-only morning drive; opens 7 AM"},
-    "sun": {"sunset": "7:13 PM", "sunrise_next": "6:50 AM", "tzabbr": "MDT", "moon": 18.9},
-    "road": "two_lane",
-    "legs": [
-      {"to": "Childress", "driver": "jon", "note": "Hitch up after the wildlife drive, then two-lane US-62 through Altus. Fuel and snacks at Childress."},
-      {"to": "Dickens", "driver": "logan", "note": "Two-lane ranch country. Watch the crosswinds. Quick swap at Dickens."},
-      {"to": "Lubbock", "driver": "austin", "note": "US-82 to lunch at Silver Falls, then up onto the Caprock to Lubbock for fuel. Jon's call if it's gusty."},
-      {"to": "Hobbs", "driver": "xavier", "note": "Four-lane US-62 across the flat Llano Estacado. Quick swap in Hobbs."},
-      {"to": "camp", "driver": "jon", "note": "Oil-field truck traffic into Carlsbad, then the campground."}
-    ]
-  },
-  {
-    "day": 5,
-    "date": "2027-03-28",
-    "dow": "Sun",
-    "title": "Easter Sunday: into the cave, over the mountain, onto the dunes",
-    "from": "Carlsbad, NM",
-    "to": "Oliver Lee Memorial State Park, NM",
-    "tz": null,
-    "phase": "sw",
-    "tow_miles": 214,
-    "truck_miles": 70,
-    "drive_hours": 5.5,
-    "clock_change": null,
-    "odometer_end": 1925,
-    "camp": "oliverlee",
-    "waypoints": [{"name": "Carlsbad RV Park", "lat": 32.3677, "lon": -104.2347}, {"name": "White's City", "lat": 32.176, "lon": -104.375}, {"name": "Carlsbad Caverns", "lat": 32.1752, "lon": -104.4436}, {"name": "White's City", "lat": 32.176, "lon": -104.375}, {"name": "Carlsbad", "lat": 32.42, "lon": -104.23}, {"name": "Artesia", "lat": 32.842, "lon": -104.403}, {"name": "Hope", "lat": 32.81, "lon": -104.73}, {"name": "Mayhill", "lat": 32.88, "lon": -105.48}, {"name": "Cloudcroft", "lat": 32.957, "lon": -105.742}, {"name": "High Rolls", "lat": 32.95, "lon": -105.84}, {"name": "Alamogordo", "lat": 32.8995, "lon": -105.96}, {"name": "Oliver Lee SP", "lat": 32.7474, "lon": -105.9147}],
-    "stops": [{"name": "Carlsbad Caverns — Natural Entrance + Big Room", "lat": 32.1752, "lon": -104.4436, "kind": "cave"}, {"name": "Cloudcroft (8,600 ft pines)", "lat": 32.957, "lon": -105.742, "kind": "view"}, {"name": "White Sands sunset sledding (truck only)", "lat": 32.818, "lon": -106.27, "kind": "nature"}],
-    "schedule": [{"time": "7:45 AM", "what": "Easter morning: baskets for the kids, then egg casserole (in the oven by 6:45) and cinnamon rolls. Pack up after breakfast."}, {"time": "8:45 AM", "what": "Dump the tanks and leave camp. Coffee at Grind Time on National Parks Hwy on the way (check its Easter hours), then about 20 minutes to the cavern road."}, {"time": "9:30 AM", "what": "Timed entry: walk in through the Natural Entrance (1.25 mi, steep switchbacks down about 750 ft) and loop the Big Room (1.25 mi), then ride the elevator up. Plan on about 3 hours.", "at": "Carlsbad Caverns — Natural Entrance + Big Room"}, {"time": "12:45 PM", "what": "Quick picnic lunch in the visitor center lot, then US-285 to Artesia and US-82 west up into the Sacramento Mountains."}, {"time": "4:15 PM", "what": "Cloudcroft at 8,600 ft: stretch in the pines. Then a long, steep grade down to Alamogordo, so use tow/haul mode and low gear.", "at": "Cloudcroft"}, {"time": "5:30 PM", "what": "White Sands: leave the camper in the large-vehicle lot by the Administration Building. Buy a saucer sled and wax at the park store, then sled the big dunes along Dunes Drive.", "at": "White Sands sunset sledding (truck only)"}, {"time": "7:22 PM", "what": "Easter sunset picnic on the dunes. The moon doesn't rise until about 2 AM, so stay a few minutes for the first stars."}, {"time": "8:15 PM", "what": "Oliver Lee Memorial State Park, 25 minutes away. Set up by headlamp.", "at": "camp"}],
-    "heads_up": "It's Easter Sunday, so expect a busy cave and some closed shops. Carlsbad Caverns tickets release 30 days ahead at 8 AM MT (Fri Feb 26 for this date), and holiday weekends go fast, so be on Recreation.gov right at 8. Pass holders need a timed ticket too. The bats don't arrive until later in the spring, so there's no bat flight yet.",
-    "meals": {"breakfast": "Easter breakfast: egg casserole and cinnamon rolls", "lunch": "Picnic in the cavern visitor center lot", "dinner": "Easter sunset picnic on the dunes: subs, cold fried chicken, cookies"},
-    "coffee": {"name": "Grind Time Coffee", "town": "Carlsbad, NM", "note": "National Parks Hwy, on the way to the caverns; check Easter hours"},
-    "sun": {"sunset": "7:20 PM", "sunrise_next": "6:55 AM", "tzabbr": "MDT", "moon": 19.7},
-    "road": "two_lane",
-    "legs": [
-      {"to": "Carlsbad", "driver": "jon", "note": "Up the cavern road and back down with the camper, then north through Carlsbad. Quick swap on the north side of town."},
-      {"to": "Artesia", "driver": "xavier", "note": "Four-lane US-285 to Artesia."},
-      {"to": "Mayhill", "driver": "logan", "note": "US-82 climbing into the Sacramento Mountains. Swap at Mayhill before the twisty part."},
-      {"to": "camp", "driver": "jon", "note": "Up to Cloudcroft, the long steep grade down to Alamogordo, then White Sands and camp after dark."}
-    ]
-  },
-  {
-    "day": 6,
-    "date": "2027-03-29",
-    "dow": "Mon",
-    "title": "Old Mesilla, rock hunting, and a night in the rocks",
-    "from": "Oliver Lee SP, NM",
-    "to": "City of Rocks State Park, NM",
-    "tz": null,
-    "phase": "sw",
-    "tow_miles": 200,
-    "truck_miles": 6,
-    "drive_hours": 4.0,
-    "clock_change": null,
-    "odometer_end": 2131,
-    "camp": "cityofrocks",
-    "waypoints": [{"name": "Oliver Lee SP", "lat": 32.7474, "lon": -105.9147}, {"name": "Alamogordo", "lat": 32.8995, "lon": -105.96}, {"name": "White Sands VC", "lat": 32.7797, "lon": -106.1717}, {"name": "San Augustin Pass", "lat": 32.43, "lon": -106.56}, {"name": "Las Cruces", "lat": 32.3199, "lon": -106.7637}, {"name": "Mesilla", "lat": 32.2735, "lon": -106.8008}, {"name": "Deming", "lat": 32.2687, "lon": -107.7586}, {"name": "Rockhound SP", "lat": 32.186, "lon": -107.612}, {"name": "Deming", "lat": 32.2687, "lon": -107.7586}, {"name": "Hurley Jct", "lat": 32.5, "lon": -107.93}, {"name": "City of Rocks SP", "lat": 32.5874, "lon": -107.974}],
-    "stops": [{"name": "La Posta de Mesilla — lunch out", "lat": 32.2735, "lon": -106.8008, "kind": "food"}, {"name": "Rockhound SP — 15 lb of rocks each!", "lat": 32.186, "lon": -107.612, "kind": "rock"}, {"name": "Faywood Hot Springs (truck, 5 min)", "lat": 32.5605, "lon": -107.984, "kind": "view"}],
-    "schedule": [{"time": "8:00 AM", "what": "Pancakes on the stone. Fill the fresh-water tank before you leave: tonight has no hookups."}, {"time": "9:00 AM", "what": "US-70 west past White Sands and over San Augustin Pass. Expect a Border Patrol checkpoint and possible missile-test closures."}, {"time": "10:30 AM", "what": "Old Mesilla: coffee at The Bean of Mesilla on Avenida de Mesilla, then wander the 1850s adobe plaza.", "at": "Mesilla"}, {"time": "11:00 AM", "what": "Lunch out at La Posta de Mesilla when it opens: a stagecoach-stop restaurant since 1939, with green chile, a parrot aviary, and a piranha tank."}, {"time": "1:15 PM", "what": "Rockhound State Park: everyone may take up to 15 lb of rocks (geodes, agate, quartz) from the trails. Bring bags and a small hand tool.", "at": "Rockhound SP — 15 lb of rocks each!"}, {"time": "3:45 PM", "what": "City of Rocks State Park, your off-grid night: back into a dry site among the 40-ft volcanic spires.", "at": "camp"}, {"time": "4:30 PM", "what": "Faywood Hot Springs, 5 minutes away in the truck: an hour in the Big Dipper private pool (fits up to 10, about 102°F).", "at": "Faywood Hot Springs (truck, 5 min)"}, {"time": "6:00 PM", "what": "Philly cheesesteaks on the stone, which needs no hookups, then scramble the rocks before the 7:29 sunset. The moon doesn't rise until after 2 AM, so the stars over the spires should be spectacular."}],
-    "heads_up": "Faywood requires a prepaid reservation and has clothing-optional areas, so book the private Big Dipper pool for your group. Tonight is your off-grid night. Dump at Carlsbad on Day 5, top off fresh water at Oliver Lee this morning, and conserve: the next sewer hookup is Willcox on night 7. Also, US-70 can close for up to 3 hours during missile tests, so check the White Sands closure page the night before.",
-    "meals": {"breakfast": "Pancakes, eggs, and bacon", "lunch": "La Posta de Mesilla, a stagecoach-stop restaurant since 1939", "dinner": "Philly cheesesteaks (no hookups needed)"},
-    "coffee": {"name": "The Bean of Mesilla", "town": "Mesilla, NM", "note": "Avenida de Mesilla, open Mondays from 7:30"},
-    "sun": {"sunset": "7:29 PM", "sunrise_next": "7:02 AM", "tzabbr": "MDT", "moon": 20.6},
-    "road": "mixed",
-    "legs": [
-      {"to": "Mesilla", "driver": "jon", "note": "US-70 over San Augustin Pass, the Border Patrol checkpoint, and the streets of Las Cruces and Old Mesilla."},
-      {"to": "Rockhound SP", "driver": "austin", "note": "I-10 west to Deming, then the state road to Rockhound."},
-      {"to": "camp", "driver": "xavier", "note": "Back through Deming and two-lane US-180 north. Jon backs into the dry site."}
-    ]
-  },
-  {
-    "day": 7,
-    "date": "2027-03-30",
-    "dow": "Tue",
-    "title": "Into Arizona: set up in Willcox for two nights",
-    "from": "City of Rocks SP, NM",
-    "to": "Willcox Wine Country KOA Holiday, AZ",
-    "tz": null,
-    "phase": "sw",
-    "tow_miles": 160,
-    "truck_miles": 0,
-    "drive_hours": 3.0,
-    "clock_change": "+1 h (Arizona)",
-    "odometer_end": 2291,
-    "camp": "willcoxkoa",
-    "waypoints": [{"name": "City of Rocks SP", "lat": 32.5874, "lon": -107.974}, {"name": "Deming", "lat": 32.2687, "lon": -107.7586}, {"name": "Lordsburg", "lat": 32.35, "lon": -108.71}, {"name": "San Simon", "lat": 32.27, "lon": -109.22}, {"name": "Bowie", "lat": 32.32, "lon": -109.49}, {"name": "Willcox east exit", "lat": 32.255, "lon": -109.8}, {"name": "Willcox KOA", "lat": 32.268, "lon": -109.846}],
-    "stops": [],
-    "schedule": [{"time": "8:00 AM MT", "what": "Slow morning in the rocks with hash browns and eggs on the stone, then west on I-10. Arizona is an hour behind New Mexico."}, {"time": "10:15 AM AZ", "what": "Willcox Wine Country KOA Holiday. Call ahead for early check-in, then unhitch, dump the tanks, and hook up. You're set for two nights.", "at": "camp"}, {"time": "Noon", "what": "Quesadillas on the stone, laundry, and long showers after the off-grid night."}, {"time": "1:00 PM", "what": "Coffee at Dos Cabezas Coffee Co. downtown, then a grocery restock at the Safeway on N Bisbee Ave."}, {"time": "Afternoon", "what": "Heated pool, hot tub, and Blue Bell ice cream from the camp store."}, {"time": "Optional", "what": "Downtown Willcox has a string of wine tasting rooms and the Rex Allen cowboy museum."}, {"time": "Optional", "what": "A second hot springs soak: Essence of Tranquility, about an hour away near Safford, has mineral tubs from 98 to 106°F for ages 13 and up. Call ahead."}, {"time": "6:00 PM", "what": "Hibachi night on the stone: chicken, shrimp, and fried rice. Sunset is at 6:37."}],
-    "heads_up": "Arizona doesn't use daylight saving time, so you gain an hour at the state line. The KOA sits between I-10 and a truck stop, so ask for a site away from the interstate.",
-    "meals": {"breakfast": "Hash browns, eggs, and sausage (no power needed)", "lunch": "Quesadillas at the KOA", "dinner": "Hibachi night: chicken, shrimp, and fried rice"},
-    "coffee": {"name": "Dos Cabezas Coffee Co.", "town": "Willcox, AZ", "note": "S Haskell Ave, downtown"},
-    "sun": {"sunset": "6:37 PM", "sunrise_next": "6:09 AM", "tzabbr": "MST", "moon": 21.4},
-    "road": "interstate",
-    "legs": [
-      {"to": "Lordsburg", "driver": "austin", "note": "Two-lane to Deming, then I-10 west. Quick swap at Lordsburg."},
-      {"to": "camp", "driver": "logan", "note": "I-10 into Arizona. If dust is blowing near Lordsburg or San Simon, Jon takes it."}
-    ]
-  },
-  {
-    "day": 8,
-    "date": "2027-03-31",
-    "dow": "Wed",
-    "title": "Chiricahua: the scenic drive to Massai Point and the Wonderland of Rocks",
-    "from": "Willcox, AZ",
-    "to": "Willcox Wine Country KOA Holiday, AZ (2nd night)",
-    "tz": null,
-    "phase": "sw",
-    "tow_miles": 0,
-    "truck_miles": 95,
-    "drive_hours": 2.25,
-    "clock_change": null,
-    "odometer_end": 2386,
-    "camp": "willcoxkoa",
-    "waypoints": [{"name": "Willcox KOA", "lat": 32.268, "lon": -109.846}, {"name": "Willcox KOA", "lat": 32.268, "lon": -109.846}],
-    "stops": [{"name": "Chiricahua NP — Echo Canyon Loop", "lat": 32.0127, "lon": -109.3247, "kind": "nature"}, {"name": "Massai Point", "lat": 32.0158, "lon": -109.3176, "kind": "view"}],
-    "schedule": [{"time": "7:30 AM", "what": "Pancakes and bacon on the stone, then pack lunch and water. There's no food, fuel, or water for sale in the park."}, {"time": "8:30 AM", "what": "Coffee from the Desert Brew drive-thru, then the truck 45 minutes south on AZ-186 to Chiricahua National Park. The camper stays hooked up at the KOA."}, {"time": "9:30 AM", "what": "Bonita Canyon Drive: the 8-mile scenic drive climbs past the visitor center through the rock pinnacles to Massai Point. Use the pullouts on the way up."}, {"time": "10:00 AM", "what": "Massai Point: the 360° view over the Wonderland of Rocks from the top of the drive.", "at": "Massai Point"}, {"time": "10:45 AM", "what": "Hike the Echo Canyon Loop (3.3 mi) from the trailhead just below Massai Point: grottoes, balanced rocks, and hoodoos. Picnic lunch after."}, {"time": "Optional", "what": "The short climb to the Sugarloaf Mountain fire lookout (1.8 mi round trip), the highest point on the drive."}, {"time": "2:30 PM", "what": "Back down the scenic drive and north to Willcox."}, {"time": "3:30 PM", "what": "Pool and hot tub, then street tacos on the stone. Fuel up in Willcox for tomorrow and get to bed early. Sunset is at 6:38."}],
-    "heads_up": "The park charges no entrance fee. Trailers and vehicles over 24 ft aren't allowed on the scenic drive, so the camper stays at the KOA. The Echo Canyon lot fills fast in March; if it's full, start the loop from Massai Point. Tomorrow is the longest desert day, about 9 hours.",
-    "meals": {"breakfast": "Pancakes and bacon", "lunch": "Trail picnic at Chiricahua (no food for sale in the park)", "dinner": "Street tacos (freezer taco meat)"},
-    "coffee": {"name": "Desert Brew", "town": "Willcox, AZ", "note": "N Haskell Ave drive-thru, in the truck"},
-    "sun": {"sunset": "6:38 PM", "sunrise_next": "6:07 AM", "tzabbr": "MST", "moon": 22.3},
-    "road": "two_lane"
-  },
-  {
-    "day": 9,
-    "date": "2027-04-01",
-    "dow": "Thu",
-    "title": "Salt River Canyon to the Petrified Forest",
-    "from": "Willcox, AZ",
-    "to": "Grants KOA Journey, NM",
-    "tz": null,
-    "phase": "sw",
-    "tow_miles": 441,
-    "truck_miles": 0,
-    "drive_hours": 9.0,
-    "clock_change": "−1 h (Mountain)",
-    "odometer_end": 2827,
-    "camp": "grantskoa",
-    "waypoints": [{"name": "Willcox KOA", "lat": 32.268, "lon": -109.846}, {"name": "US-191 exit", "lat": 32.305, "lon": -109.675}, {"name": "Swift Trail Jct", "lat": 32.73, "lon": -109.71}, {"name": "Safford", "lat": 32.834, "lon": -109.708}, {"name": "Pima", "lat": 32.896, "lon": -109.828}, {"name": "Fort Thomas", "lat": 33.033, "lon": -109.97}, {"name": "Bylas", "lat": 33.13, "lon": -110.12}, {"name": "Peridot", "lat": 33.31, "lon": -110.45}, {"name": "Globe", "lat": 33.394, "lon": -110.787}, {"name": "Seneca", "lat": 33.75, "lon": -110.5}, {"name": "Salt River Canyon", "lat": 33.798, "lon": -110.499}, {"name": "Carrizo", "lat": 33.98, "lon": -110.33}, {"name": "Show Low", "lat": 34.254, "lon": -110.03}, {"name": "Snowflake", "lat": 34.513, "lon": -110.078}, {"name": "Holbrook", "lat": 34.902, "lon": -110.158}, {"name": "Rainbow Forest", "lat": 34.8136, "lon": -109.8653}, {"name": "Crystal Forest", "lat": 34.86, "lon": -109.79}, {"name": "Blue Mesa", "lat": 34.94, "lon": -109.77}, {"name": "Painted Desert VC", "lat": 35.066, "lon": -109.781}, {"name": "Lupton", "lat": 35.35, "lon": -109.05}, {"name": "Gallup", "lat": 35.528, "lon": -108.742}, {"name": "Thoreau", "lat": 35.4, "lon": -108.22}, {"name": "Grants KOA", "lat": 35.1452, "lon": -107.8738}],
-    "stops": [{"name": "Salt River Canyon overlook", "lat": 33.798, "lon": -110.499, "kind": "view"}, {"name": "Rainbow Forest Museum — picnic lunch", "lat": 34.8136, "lon": -109.8653, "kind": "food"}, {"name": "Petrified Forest — Giant Logs, Crystal Forest, Blue Mesa", "lat": 34.86, "lon": -109.79, "kind": "rock"}, {"name": "Painted Desert overlooks", "lat": 35.066, "lon": -109.781, "kind": "view"}],
-    "schedule": [{"time": "5:45 AM AZ", "what": "Early start: 15 minutes east on I-10, then US-191 north to Safford and US-70 west across the San Carlos Apache Reservation."}, {"time": "8:30 AM", "what": "Globe: top off the tank and grab coffee at Copper Bean on E Ash St as you come into town. Services are thin until Show Low.", "at": "Globe"}, {"time": "9:25 AM", "what": "Salt River Canyon on US-60: switchbacks down to the river bridge. Pull off at the bottom for the view.", "at": "Salt River Canyon"}, {"time": "12:25 PM", "what": "Petrified Forest, south entrance. Picnic lunch first at the covered tables by the Rainbow Forest Museum, then walk Giant Logs (0.4 mi) right behind it. Next come Crystal Forest (0.75 mi), Blue Mesa (1 mi loop), and the Painted Desert overlooks as you head north. The park road closes at 5 PM Arizona time.", "at": "Rainbow Forest Museum"}, {"time": "3:00 PM AZ", "what": "I-40 east past Gallup into New Mexico. You lose an hour."}, {"time": "6:30 PM MT", "what": "Grants KOA Journey. Call ahead so dinner is delivered to your site before the 7 PM cutoff. Tonight is the coldest night of the trip.", "at": "camp"}],
-    "heads_up": "It's illegal to take any petrified wood from the park. Buy a polished piece at the rock shops in Holbrook instead. This is a long day, so call the Grants KOA from the road to order tonight's delivered dinner before the 7 PM cutoff. Tonight drops to the mid-20s, so unhook the water hose and keep the furnace on.",
-    "meals": {"breakfast": "Breakfast burritos in the truck", "lunch": "Picnic at the Rainbow Forest tables, Petrified Forest", "dinner": "Grants KOA camp kitchen delivers to your site (call ahead, 7 PM cutoff)"},
-    "coffee": {"name": "Copper Bean Coffee", "town": "Globe, AZ", "note": "E Ash St, on US-60/70 coming into town"},
-    "sun": {"sunset": "7:32 PM", "sunrise_next": "6:57 AM", "tzabbr": "MDT", "moon": 23.1},
-    "road": "two_lane",
-    "legs": [
-      {"to": "Safford", "driver": "jon", "note": "5:45 AM start in the dark on US-191."},
-      {"to": "Globe", "driver": "logan", "note": "Two-lane US-70 across the San Carlos Apache Reservation."},
-      {"to": "Show Low", "driver": "jon", "note": "Salt River Canyon: switchbacks down to the river and back up."},
-      {"to": "Rainbow Forest", "driver": "xavier", "note": "Two-lane through Snowflake and Holbrook to the park's south entrance and the picnic tables."},
-      {"to": "Gallup", "driver": "austin", "note": "The Petrified Forest park road with photo stops (Jon parks the rig), then I-40 east. Swap in Gallup."},
-      {"to": "camp", "driver": "xavier", "note": "I-40 to Grants. Call the KOA from the road about dinner."}
-    ]
-  },
-  {
-    "day": 10,
-    "date": "2027-04-02",
-    "dow": "Fri",
-    "title": "Route 66 east, a Palo Duro sunset, and an indoor pool",
-    "from": "Grants, NM",
-    "to": "Big Texan RV Ranch, Amarillo, TX",
-    "tz": null,
-    "phase": "home",
-    "tow_miles": 364,
-    "truck_miles": 70,
-    "drive_hours": 8.0,
-    "clock_change": "−1 h (Central)",
-    "odometer_end": 3261,
-    "camp": "bigtexan",
-    "waypoints": [{"name": "Grants KOA", "lat": 35.1452, "lon": -107.8738}, {"name": "Laguna", "lat": 35.04, "lon": -107.39}, {"name": "Albuquerque", "lat": 35.084, "lon": -106.65}, {"name": "Clines Corners", "lat": 35.01, "lon": -105.67}, {"name": "Santa Rosa", "lat": 34.938, "lon": -104.682}, {"name": "Tucumcari", "lat": 35.1717, "lon": -103.725}, {"name": "Adrian", "lat": 35.274, "lon": -102.668}, {"name": "Vega", "lat": 35.243, "lon": -102.428}, {"name": "Amarillo West", "lat": 35.187, "lon": -101.987}, {"name": "Amarillo", "lat": 35.2, "lon": -101.83}, {"name": "Big Texan RV Ranch", "lat": 35.1945, "lon": -101.7711}],
-    "stops": [{"name": "El Malpais Sandstone Bluffs (optional)", "lat": 34.9456, "lon": -107.8379, "kind": "view"}, {"name": "Blue Hole, Santa Rosa — picnic lunch", "lat": 34.9406, "lon": -104.673, "kind": "food"}, {"name": "Palo Duro Canyon sunset (truck only)", "lat": 34.95, "lon": -101.66, "kind": "view"}],
-    "schedule": [{"time": "7:00 AM MT", "what": "Free pancake breakfast at the KOA, then I-40 east, old Route 66 country the whole way."}, {"time": "Optional", "what": "El Malpais Sandstone Bluffs overlook, 10 miles south of I-40, for a view over old lava flows. It adds about 45 minutes to the times below."}, {"time": "9:30 AM", "what": "Albuquerque: fuel, coffee at Humble Coffee on Lomas Blvd, and a grocery restock for the last three days.", "at": "Albuquerque"}, {"time": "11:30 AM", "what": "Blue Hole, Santa Rosa: picnic lunch beside an 80-ft-deep artesian spring with sapphire-blue water. There are picnic tables, restrooms, and a few little ponds to walk around.", "at": "Blue Hole"}, {"time": "1:15 PM", "what": "Tucumcari: fuel and a quick driver swap. Route 66 neon and murals line the old main street if you want a look.", "at": "Tucumcari"}, {"time": "4:30 PM CT", "what": "Big Texan RV Ranch, I-40 exit 74. Pull through, unhitch, and swim in the indoor heated pool (it closes at 7 PM).", "at": "camp"}, {"time": "6:00 PM", "what": "Snacks in the truck, then 40 minutes to Palo Duro Canyon State Park and down to the canyon floor for the 8:08 sunset under 800-ft cliffs."}, {"time": "9:00 PM", "what": "Late dinner out at the Big Texan Steak Ranch, home of the 72-oz steak challenge, right on the way back (open until 10:30)."}],
-    "heads_up": "Palo Duro charges a per-person day-use fee at the gate. The road down to the canyon floor is steep and winding, but easy with just the truck.",
-    "meals": {"breakfast": "Free pancake breakfast at the Grants KOA", "lunch": "Sandwiches and pasta salad at Blue Hole", "dinner": "Big Texan Steak Ranch, a late steak dinner after Palo Duro"},
-    "coffee": {"name": "Humble Coffee", "town": "Albuquerque, NM", "note": "Lomas Blvd NE, a few minutes off I-40"},
-    "sun": {"sunset": "8:09 PM", "sunrise_next": "7:31 AM", "tzabbr": "CDT", "moon": 23.9},
-    "road": "interstate",
-    "legs": [
-      {"to": "Albuquerque", "driver": "jon", "note": "The long downhill into Albuquerque and city traffic to the coffee and grocery stop."},
-      {"to": "Santa Rosa", "driver": "logan", "note": "Out of town on I-40 and up through Tijeras Canyon to lunch at Blue Hole."},
-      {"to": "Tucumcari", "driver": "xavier", "note": "I-40 to a fuel stop and quick swap in Tucumcari."},
-      {"to": "camp", "driver": "austin", "note": "I-40 into Texas and Amarillo. The RV Ranch is a pull-through."}
-    ]
-  },
-  {
-    "day": 11,
-    "date": "2027-04-03",
-    "dow": "Sat",
-    "title": "Big push across Oklahoma to Route 66 Missouri",
-    "from": "Amarillo, TX",
-    "to": "Camp Mi Casa, Carthage, MO",
-    "tz": null,
-    "phase": "home",
-    "tow_miles": 486,
-    "truck_miles": 0,
-    "drive_hours": 8.5,
-    "clock_change": null,
-    "odometer_end": 3747,
-    "camp": "campmicasa",
-    "waypoints": [{"name": "Big Texan RV Ranch", "lat": 35.1945, "lon": -101.7711}, {"name": "Groom", "lat": 35.2, "lon": -101.1}, {"name": "Shamrock", "lat": 35.214, "lon": -100.249}, {"name": "Elk City", "lat": 35.41, "lon": -99.4}, {"name": "Clinton", "lat": 35.515, "lon": -98.967}, {"name": "El Reno", "lat": 35.53, "lon": -97.95}, {"name": "Oklahoma City", "lat": 35.4676, "lon": -97.5164}, {"name": "Stroud", "lat": 35.75, "lon": -96.66}, {"name": "Tulsa", "lat": 36.154, "lon": -95.993}, {"name": "Vinita", "lat": 36.638, "lon": -95.154}, {"name": "Miami", "lat": 36.87, "lon": -94.88}, {"name": "Joplin", "lat": 37.08, "lon": -94.51}, {"name": "Camp Mi Casa", "lat": 37.1735, "lon": -94.3768}],
-    "stops": [{"name": "Route 66 Park, Lake Overholser — picnic lunch", "lat": 35.494, "lon": -97.691, "kind": "food"}],
-    "schedule": [{"time": "7:30 AM", "what": "Free coffee and bagels at the RV Ranch office."}, {"time": "8:00 AM", "what": "Coffee for the adults at Palace Coffee on Wolflin Ave, right off I-40, then east across the Texas Panhandle."}, {"time": "10:30 AM", "what": "Elk City: fuel and stretch.", "at": "Elk City"}, {"time": "12:45 PM", "what": "Route 66 Park on Lake Overholser, a few miles north of I-40 on Oklahoma City's west side: picnic lunch, a climb up the Cyrus Avery observation tower, and a big playground. Then across the city to the Turner and Will Rogers turnpikes, which are cashless and billed by plate or PikePass.", "at": "Route 66 Park"}, {"time": "6:00 PM", "what": "Camp Mi Casa on Route 66, just past Joplin. Pull through and stay hitched. Optional dinner out: Iggy's Diner, a 1950s-style Route 66 diner 3 miles away in Carthage (closes at 8).", "at": "camp"}],
-    "heads_up": "This is one of the long ones, about 8½ hours of towing. Swap drivers at every fuel stop. At Route 66 Park the only picnic tables are in one pavilion that groups can rent, so if it's taken, set up the camp chairs by the pond or eat in the camper.",
-    "meals": {"breakfast": "Free coffee and bagels at the Big Texan RV Ranch, plus fruit and yogurt", "lunch": "Wraps and snacks at Route 66 Park, Lake Overholser", "dinner": "Iggy's Diner on Route 66 in Carthage (closes at 8)"},
-    "coffee": {"name": "Palace Coffee", "town": "Amarillo, TX", "note": "Wolflin Ave, right off I-40"},
-    "sun": {"sunset": "7:41 PM", "sunrise_next": "6:59 AM", "tzabbr": "CDT", "moon": 24.8},
-    "road": "interstate",
-    "legs": [
-      {"to": "Elk City", "driver": "austin", "note": "I-40 across the Panhandle. Ease off in crosswinds."},
-      {"to": "Route 66 Park", "driver": "logan", "note": "I-40 to Oklahoma City's west side, then a few miles north to the Route 66 Park picnic."},
-      {"to": "Vinita", "driver": "jon", "note": "From the lake across Oklahoma City to the Turner Turnpike, then Tulsa. Quick swap at Vinita."},
-      {"to": "camp", "driver": "xavier", "note": "Will Rogers Turnpike to Joplin. Camp Mi Casa is a pull-through, so stay hitched."}
-    ]
-  },
-  {
-    "day": 12,
-    "date": "2027-04-04",
-    "dow": "Sun",
-    "title": "Sunday: across Missouri and into Indiana",
-    "from": "Carthage, MO",
-    "to": "Terre Haute Campground, IN",
-    "tz": null,
-    "phase": "home",
-    "tow_miles": 455,
-    "truck_miles": 0,
-    "drive_hours": 8.25,
-    "clock_change": "+1 h (Eastern)",
-    "odometer_end": 4202,
-    "camp": "terrehaute",
-    "waypoints": [{"name": "Camp Mi Casa", "lat": 37.1735, "lon": -94.3768}, {"name": "Springfield", "lat": 37.21, "lon": -93.29}, {"name": "Lebanon", "lat": 37.68, "lon": -92.66}, {"name": "Rolla", "lat": 37.95, "lon": -91.77}, {"name": "Sullivan", "lat": 38.21, "lon": -91.16}, {"name": "Pacific", "lat": 38.48, "lon": -90.74}, {"name": "St. Louis", "lat": 38.627, "lon": -90.1994}, {"name": "Vandalia", "lat": 38.96, "lon": -89.09}, {"name": "Effingham", "lat": 39.12, "lon": -88.5434}, {"name": "Terre Haute Campground", "lat": 39.4264, "lon": -87.3264}],
-    "stops": [{"name": "Maramec Spring Park — picnic lunch", "lat": 37.9551, "lon": -91.5314, "kind": "food"}],
-    "schedule": [{"time": "7:30 AM", "what": "French toast and bacon on the stone, then I-44 east through the Ozarks again."}, {"time": "8:45 AM", "what": "Springfield: coffee at Echelon Coffee, right off I-44 at exit 80. Check its Sunday hours; the Starbucks at Kansas Expressway and I-44 is the backup.", "at": "Springfield"}, {"time": "12:00 PM", "what": "Maramec Spring Park, about 6 miles south of I-44 at St. James (exit 195): a picnic by Missouri's fifth-largest spring, which pours out about 100 million gallons a day, with trout in the stream and the ruins of the old iron works. $5 a car. Fuel in St. James on the way back to I-44.", "at": "Maramec Spring Park"}, {"time": "2:10 PM", "what": "Straight through St. Louis on I-44 to I-70 east and across the Mississippi. You'll see the Arch from the bridge.", "at": "St. Louis"}, {"time": "3:55 PM CT", "what": "Effingham: fuel and a stretch at one of the big truck stops.", "at": "Effingham"}, {"time": "6:40 PM ET", "what": "Terre Haute Campground, about 3 miles off I-70. You lose an hour at the Indiana line. Sunday dinner (ham and cheesy potatoes) and a campfire.", "at": "camp"}],
-    "heads_up": "You lose an hour at the Indiana line, so it's about 8¼ hours of towing. Plan fuel at the big interstate truck stops. Maramec Spring Park's gate is open daily, and the picnic comes from the cooler. The side trip adds about 25 minutes to the day.",
-    "meals": {"breakfast": "French toast and bacon", "lunch": "Picnic at Maramec Spring Park", "dinner": "Sunday dinner: spiral ham, cheesy potatoes, rolls, then s'mores"},
-    "coffee": {"name": "Echelon Coffee", "town": "Springfield, MO", "note": "I-44 exit 80; check Sunday hours (Starbucks at Kansas Expy and I-44 is the backup)"},
-    "sun": {"sunset": "8:15 PM", "sunrise_next": "7:27 AM", "tzabbr": "EDT", "moon": 25.7},
-    "road": "interstate",
-    "legs": [
-      {"to": "Springfield", "driver": "xavier", "note": "I-44 to the coffee stop."},
-      {"to": "Maramec Spring Park", "driver": "logan", "note": "I-44 through the Ozarks, then about 6 miles south of St. James to the Maramec Spring picnic."},
-      {"to": "Pacific", "driver": "austin", "note": "Back to I-44 (fuel in St. James), then on to the edge of the St. Louis area. Quick swap at Pacific."},
-      {"to": "Effingham", "driver": "jon", "note": "Through St. Louis, over the Mississippi, then I-70 to Effingham."},
-      {"to": "camp", "driver": "xavier", "note": "I-70 into Indiana. You lose an hour at the state line."}
-    ]
-  },
-  {
-    "day": 13,
-    "date": "2027-04-05",
-    "dow": "Mon",
-    "title": "Home stretch",
-    "from": "Terre Haute, IN",
-    "to": "Caro, MI",
-    "tz": null,
-    "phase": "home",
-    "tow_miles": 430,
-    "truck_miles": 0,
-    "drive_hours": 7.5,
-    "clock_change": null,
-    "odometer_end": 4632,
-    "camp": null,
-    "waypoints": [{"name": "Terre Haute Campground", "lat": 39.4264, "lon": -87.3264}, {"name": "Indianapolis", "lat": 39.7684, "lon": -86.1581}, {"name": "Marion", "lat": 40.558, "lon": -85.659}, {"name": "Fort Wayne", "lat": 41.0793, "lon": -85.1394}, {"name": "Coldwater", "lat": 41.94, "lon": -85.0}, {"name": "Marshall", "lat": 42.272, "lon": -84.963}, {"name": "Lansing", "lat": 42.7325, "lon": -84.5555}, {"name": "Flint", "lat": 43.0125, "lon": -83.6875}, {"name": "Caro", "lat": 43.491, "lon": -83.397}],
-    "stops": [{"name": "Pokagon State Park — lunch by Lake James", "lat": 41.7139, "lon": -85.0253, "kind": "food"}],
-    "schedule": [{"time": "7:00 AM ET", "what": "Breakfast sandwiches from the oven, then I-70 east toward Indianapolis."}, {"time": "8:30 AM", "what": "Indianapolis: around on I-465 to I-69 north.", "at": "Indianapolis"}, {"time": "10:45 AM", "what": "Fort Wayne: fuel, plus coffee at Conjure Coffee on W Jefferson Blvd (I-69 exit 302).", "at": "Fort Wayne"}, {"time": "12:00 PM", "what": "Pokagon State Park (I-69 exit 354): lunch by Lake James at the park you only saw at dusk on Night 1. Pick a picnic area near the beach for the lake view.", "at": "Pokagon State Park"}, {"time": "4:00 PM", "what": "Home in Caro.", "at": "Caro"}],
-    "heads_up": "With the Terre Haute night, the last day is about 7½ hours of towing instead of 11¼, and you're home by about 4. Pokagon charges Indiana's out-of-state gate fee again, about $16 per vehicle.",
-    "meals": {"breakfast": "Breakfast sandwiches from the oven, plus the last of the fruit", "lunch": "Last of the sandwich supplies, by Lake James at Pokagon", "dinner": "Home in Caro by about 4 PM"},
-    "coffee": {"name": "Conjure Coffee", "town": "Fort Wayne, IN", "note": "W Jefferson Blvd, I-69 exit 302"},
-    "sun": {"moon": 26.6},
-    "road": "interstate",
-    "legs": [
-      {"to": "Indianapolis", "driver": "logan", "note": "I-70 east. Swap on the west side, before I-465."},
-      {"to": "Fort Wayne", "driver": "jon", "note": "I-465 around Indianapolis, then I-69 north."},
-      {"to": "Pokagon State Park", "driver": "austin", "note": "I-69 north to lunch at Pokagon."},
-      {"to": "Lansing", "driver": "xavier", "note": "I-69 into Michigan and past Marshall. Quick swap at a Lansing exit."},
-      {"to": "camp", "driver": "jon", "note": "Through Flint and up M-15 to home."}
-    ]
+   "id": "xavier",
+   "name": "Xavier"
   }
-  ],
-  "notes_for_app": "Optional app fields: camps.*.phone/phone_note, days[].road (interstate | two_lane | mixed) sets the default towing speed, schedule[].at names the waypoint, stop, or 'camp' the time refers to (used for planned-vs-actual). drivers[] + days[].legs[] set the driving rotation."
+ ],
+ "driving_rules": [
+  "This rotation is for the lead vehicle. Jon rides shotgun whenever one of the boys is driving.",
+  "Jon keeps the big cities (Indianapolis, St. Louis, Oklahoma City, Albuquerque), the steep grades (Ruidoso down to Tularosa, San Augustin Pass, Salt River Canyon, the Palo Duro road) and anything in the dark.",
+  "Gusty wind, blowing dust, rain or heavy traffic on a boy's leg: Jon takes it and that boy gets a later one. Reassign the leg in the app so the hours stay even.",
+  "Swap at every fuel stop. Nobody drives much more than 2½ hours at a stretch.",
+  "Basil gets water, a window seat and a warm cabin at night. Never leave him in a hot or freezing car."
+ ],
+ "routes_file": "spring-break-27.routes.json",
+ "camps": {
+  "angolakoa": {
+   "name": "Angola / Hogback Lake KOA",
+   "state": "IN",
+   "lat": 41.6333,
+   "lon": -85.0866,
+   "elev": 960,
+   "nights": [
+    1
+   ],
+   "kind": "std",
+   "hookups": "Heated camping cabins or deluxe cabins with a bath",
+   "fee": "Ask when you call",
+   "book": "NOT BOOKED. Call 260-665-5353. Their main season opens Apr 2, 2027 and water may not be on yet, so ask if cabins and bathrooms are open Mar 24",
+   "notes": "Lakeside KOA just off I-69. Backup if the cabins aren't open: the rustic cabins at Potawatomi Inn in Pokagon State Park, a few miles away (877-563-4371).",
+   "low": 27,
+   "high": 47,
+   "phone": "260-665-5353",
+   "phone_note": "Campground office"
+  },
+  "merameccg": {
+   "name": "Meramec Campground",
+   "state": "MO",
+   "lat": 38.2732,
+   "lon": -91.1024,
+   "elev": 900,
+   "nights": [
+    2
+   ],
+   "kind": "std",
+   "hookups": "Cabins; the deluxe cabins have a bath and kitchen",
+   "fee": "Ask when you call",
+   "book": "NOT BOOKED. merameccampground.com or 217-342-1111. The campground is open all year; confirm cabins for Mar 25",
+   "notes": "Family-owned campground right by I-44, with an in-house pizza kitchen in season. This is the private campground, not Meramec State Park, whose cabins don't open until April.",
+   "low": 36,
+   "high": 60,
+   "phone": "217-342-1111",
+   "phone_note": "Kiefer Campgrounds"
+  },
+  "medicinepark": {
+   "name": "Medicine Park area cabins",
+   "state": "OK",
+   "lat": 34.7295,
+   "lon": -98.5003,
+   "elev": 1200,
+   "nights": [
+    3
+   ],
+   "kind": "std",
+   "hookups": "Small themed cabins; the two-queen ones sleep 4",
+   "fee": "About $140 a night and up per cabin at The Lazy Buffalo",
+   "book": "NOT BOOKED. Top pick: The Lazy Buffalo, 16260 OK-115, Cache, 580-678-2577. Ask for the cabins with two queens",
+   "notes": "The Lazy Buffalo is 3 miles from the wildlife refuge gate. The map pin is the town of Medicine Park, so use the cabin address once you book.",
+   "low": 41,
+   "high": 67,
+   "phone": "580-678-2577",
+   "phone_note": "The Lazy Buffalo"
+  },
+  "roswell": {
+   "name": "Roswell lodging",
+   "state": "NM",
+   "lat": 33.3943,
+   "lon": -104.523,
+   "elev": 3570,
+   "nights": [
+    4
+   ],
+   "kind": "std",
+   "hookups": "To be picked: probably a motel tonight",
+   "fee": "To be decided",
+   "book": "NOT PICKED. No cabins turned up in Roswell. If everyone would rather have a cabin, Travelers World Campground in Clovis lists some, but that adds about 2 hours to Easter Sunday",
+   "notes": "Sleeping here instead of Clovis is what makes room for White Sands tomorrow. The map pin is downtown Roswell.",
+   "low": 39,
+   "high": 73
+  },
+  "silvercitykoa": {
+   "name": "Silver City KOA",
+   "state": "NM",
+   "lat": 32.7782,
+   "lon": -108.191,
+   "elev": 6000,
+   "nights": [
+    5,
+    6
+   ],
+   "kind": "std",
+   "hookups": "Lodge sleeps 6 and studio sleeps 4, both with a bath; simple camping cabins near the showers",
+   "fee": "Ask when you call",
+   "book": "NOT BOOKED. KOA.com or 575-388-3351, open all year. Ask for the lodge plus the studio, two nights",
+   "notes": "Two nights, so everybody can unpack. The pool is closed until late May.",
+   "low": 36,
+   "high": 65,
+   "phone": "575-388-3351",
+   "phone_note": "Campground office"
+  },
+  "willcoxkoa": {
+   "name": "Willcox Wine Country KOA",
+   "state": "AZ",
+   "lat": 32.268,
+   "lon": -109.846,
+   "elev": 4180,
+   "nights": [
+    7,
+    8
+   ],
+   "kind": "pool",
+   "hookups": "Camping cabins; heated pool and hot tub; showers, laundry",
+   "fee": "Ask when you call",
+   "book": "NOT BOOKED. KOA.com or 520-384-3212, open all year, two nights",
+   "notes": "Open pool and hot tub, plus laundry at the halfway point. It's 39 miles from the Chiricahua visitor center. It sits between I-10 and a truck stop, so ask for a cabin on the far side. The splurge option is Triangle T Guest Ranch in Dragoon, among the giant boulders (520-586-7533); it has been listed for sale, so call first.",
+   "low": 35,
+   "high": 71,
+   "phone": "520-384-3212",
+   "phone_note": "Campground office"
+  },
+  "usarvpark": {
+   "name": "USA RV Park",
+   "state": "NM",
+   "lat": 35.5074,
+   "lon": -108.8117,
+   "elev": 6500,
+   "nights": [
+    9
+   ],
+   "kind": "std",
+   "hookups": "Basic heated camping cabins; shared bathrooms and showers",
+   "fee": "About $42 a cabin with tax",
+   "book": "NOT BOOKED. usarvpark.com or 505-863-5021. There are only 4 cabins, so book early",
+   "notes": "On old Route 66 west of Gallup. Likely the coldest night of the trip. Bring bedding.",
+   "low": 25,
+   "high": 60,
+   "phone": "505-863-5021",
+   "phone_note": "Park office"
+  },
+  "cowcamp": {
+   "name": "Cow Camp Cabins, Palo Duro Canyon",
+   "state": "TX",
+   "lat": 34.9354,
+   "lon": -101.6386,
+   "elev": 2800,
+   "nights": [
+    10
+   ],
+   "kind": "std",
+   "hookups": "Stone cabins, heat, sleep 4 each; bathhouse nearby. No linens; microwave is the only cooking inside",
+   "fee": "$60 a cabin plus $8 a person park entry (13 and up)",
+   "book": "NOT BOOKED. BOOK THIS ONE FIRST: only 4 cabins. Texas State Parks reservations, 512-389-8900. Apr 2 is already open for booking",
+   "notes": "On the canyon floor. Bring sleeping bags, pillows, towels and shower shoes. Visitors mention mice, so keep food sealed or in the cars. No pets in the cabins, but Basil is a plant, so he's fine.",
+   "low": 38,
+   "high": 67,
+   "phone": "806-488-2227",
+   "phone_note": "Park office, 7:30 AM to 5:30 PM. Gate closes at 10 PM"
+  },
+  "joplinkoa": {
+   "name": "Joplin KOA",
+   "state": "MO",
+   "lat": 37.0076,
+   "lon": -94.5481,
+   "elev": 1000,
+   "nights": [
+    11
+   ],
+   "kind": "std",
+   "hookups": "Rustic heated cabins sleep up to 4, with mini fridge and microwave; bring bedding",
+   "fee": "Ask when you call",
+   "book": "NOT BOOKED. KOA.com or 417-623-2246, open all year",
+   "notes": "Easy on and off I-44. Recent reviews are mixed, with several complaints about the bathrooms and upkeep, so read the latest ones before you book. The prettier alternative is the heated yurts at Natural Falls State Park in Oklahoma ($110, 918-422-5802).",
+   "low": 41,
+   "high": 61,
+   "phone": "417-623-2246",
+   "phone_note": "Campground office"
+  },
+  "terrehaute": {
+   "name": "Terre Haute Campground",
+   "state": "IN",
+   "lat": 39.4264,
+   "lon": -87.3264,
+   "elev": 560,
+   "nights": [
+    12
+   ],
+   "kind": "std",
+   "hookups": "Heated camping cabins, deluxe cabins with a bath",
+   "fee": "Ask when you call",
+   "book": "NOT BOOKED. Kiefer Campgrounds: 217-342-1111, open all year",
+   "notes": "About 3 miles off I-70, with a playground and a game room. The other choice is Prairie Creek Park's cabins ($70 to $80, sleep 4, heated, 812-898-2279); that park opened Apr 1 last season, so confirm 2027 dates.",
+   "low": 37,
+   "high": 59,
+   "phone": "812-917-5671",
+   "phone_note": "Campground office. Booking: 217-342-1111"
+  }
+ },
+ "days": [
+  {
+   "day": 1,
+   "date": "2027-03-24",
+   "dow": "Wed",
+   "title": "After school: off to the lake",
+   "from": "Caro, MI",
+   "to": "Angola, IN",
+   "tz": null,
+   "phase": "out",
+   "tow_miles": 202,
+   "truck_miles": 0,
+   "drive_hours": 3.17,
+   "clock_change": null,
+   "odometer_end": 202,
+   "camp": "angolakoa",
+   "waypoints": [
+    {
+     "name": "Caro",
+     "lat": 43.491,
+     "lon": -83.397
+    },
+    {
+     "name": "Flint",
+     "lat": 43.0125,
+     "lon": -83.6875
+    },
+    {
+     "name": "Lansing",
+     "lat": 42.7325,
+     "lon": -84.5555
+    },
+    {
+     "name": "Marshall",
+     "lat": 42.272,
+     "lon": -84.963
+    },
+    {
+     "name": "Coldwater",
+     "lat": 41.94,
+     "lon": -85.0
+    },
+    {
+     "name": "Angola KOA",
+     "lat": 41.6333,
+     "lon": -85.0866
+    }
+   ],
+   "stops": [],
+   "schedule": [
+    {
+     "time": "4:00 PM ET",
+     "what": "Roll out after school: M-15 south to I-69 at Davison, then I-69 west and south. Basil rides up front."
+    },
+    {
+     "time": "6:15 PM",
+     "what": "Marshall: coffee at Biggby on W Michigan Ave (I-69 exit 36) and a driver swap. Subs from the cooler for dinner.",
+     "at": "Marshall"
+    },
+    {
+     "time": "7:30 PM",
+     "what": "Angola / Hogback Lake KOA. Family photo with Basil. Sunset is just before 8.",
+     "at": "camp"
+    }
+   ],
+   "heads_up": "Confirm this cabin before the trip: the KOA's main season doesn't start until Apr 2. The office closes well before you arrive, so ask how late check-in works.",
+   "meals": {
+    "breakfast": "Breakfast at home",
+    "lunch": "Lunch at school or home",
+    "dinner": "Sub sandwiches packed at home"
+   },
+   "coffee": {
+    "name": "Biggby Coffee",
+    "town": "Marshall, MI",
+    "note": "W Michigan Ave, I-69 exit 36"
+   },
+   "sun": {
+    "sunset": "7:56 PM",
+    "sunrise_next": "7:35 AM",
+    "tzabbr": "EDT",
+    "moon": 16.1
+   },
+   "road": "interstate",
+   "legs": [
+    {
+     "to": "Marshall",
+     "driver": "jon",
+     "note": "M-15, then I-69 through Flint at rush hour."
+    },
+    {
+     "to": "camp",
+     "driver": "logan",
+     "note": "Easy I-69 into Indiana."
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "date": "2027-03-25",
+   "dow": "Thu",
+   "title": "Giant things in Casey, then over the Mississippi",
+   "from": "Angola, IN",
+   "to": "Sullivan, MO",
+   "tz": null,
+   "phase": "out",
+   "tow_miles": 479,
+   "truck_miles": 0,
+   "drive_hours": 7.42,
+   "clock_change": "+1 h (Central)",
+   "odometer_end": 681,
+   "camp": "merameccg",
+   "waypoints": [
+    {
+     "name": "Angola KOA",
+     "lat": 41.6333,
+     "lon": -85.0866
+    },
+    {
+     "name": "Fort Wayne",
+     "lat": 41.0793,
+     "lon": -85.1394
+    },
+    {
+     "name": "Marion",
+     "lat": 40.558,
+     "lon": -85.659
+    },
+    {
+     "name": "Fishers",
+     "lat": 39.957,
+     "lon": -86.0
+    },
+    {
+     "name": "Indianapolis",
+     "lat": 39.7684,
+     "lon": -86.1581
+    },
+    {
+     "name": "Terre Haute",
+     "lat": 39.4667,
+     "lon": -87.4139
+    },
+    {
+     "name": "Casey",
+     "lat": 39.2996,
+     "lon": -87.991
+    },
+    {
+     "name": "Effingham",
+     "lat": 39.12,
+     "lon": -88.5434
+    },
+    {
+     "name": "Vandalia",
+     "lat": 38.96,
+     "lon": -89.09
+    },
+    {
+     "name": "St. Louis",
+     "lat": 38.627,
+     "lon": -90.1994
+    },
+    {
+     "name": "Pacific",
+     "lat": 38.48,
+     "lon": -90.74
+    },
+    {
+     "name": "Meramec Campground",
+     "lat": 38.2732,
+     "lon": -91.1024
+    }
+   ],
+   "stops": [
+    {
+     "name": "Casey, IL — giant roadside attractions and lunch",
+     "lat": 39.2996,
+     "lon": -87.991,
+     "kind": "food"
+    },
+    {
+     "name": "Mississippi River crossing — first look at the Gateway Arch",
+     "lat": 38.62,
+     "lon": -90.18,
+     "kind": "view"
+    }
+   ],
+   "schedule": [
+    {
+     "time": "8:00 AM ET",
+     "what": "Breakfast at the cabin, then south on I-69."
+    },
+    {
+     "time": "8:50 AM",
+     "what": "Fort Wayne: fuel, plus coffee at Mocha Lounge on E Dupont Rd (I-69 exit 316).",
+     "at": "Fort Wayne"
+    },
+    {
+     "time": "11:40 AM CT",
+     "what": "Casey, Illinois: lunch, fuel and the world's largest wind chime, rocking chair and more, all around a small downtown.",
+     "at": "Casey"
+    },
+    {
+     "time": "2:25 PM",
+     "what": "Cross the Mississippi at St. Louis. The Arch is right there.",
+     "at": "St. Louis"
+    },
+    {
+     "time": "3:45 PM",
+     "what": "Meramec Campground, Sullivan. Family photo with Basil. Smash burgers on the Blackstone and a campfire.",
+     "at": "camp"
+    }
+   ],
+   "heads_up": "You gain an hour at the Illinois line, so this long day still gets you in mid-afternoon.",
+   "meals": {
+    "breakfast": "Easy breakfast at the cabin: bagels, fruit, yogurt",
+    "lunch": "Picnic in downtown Casey",
+    "dinner": "Smash burgers on the Blackstone"
+   },
+   "coffee": {
+    "name": "Mocha Lounge",
+    "town": "Fort Wayne, IN",
+    "note": "E Dupont Rd, I-69 exit 316"
+   },
+   "sun": {
+    "sunset": "7:20 PM",
+    "sunrise_next": "6:59 AM",
+    "tzabbr": "CDT",
+    "moon": 17.0
+   },
+   "road": "interstate",
+   "legs": [
+    {
+     "to": "Fort Wayne",
+     "driver": "xavier",
+     "note": "Morning I-69 to fuel and coffee."
+    },
+    {
+     "to": "Fishers",
+     "driver": "xavier",
+     "note": "Still Xavier: I-69 toward Indianapolis. Swap at an exit in Fishers, before I-465."
+    },
+    {
+     "to": "Terre Haute",
+     "driver": "jon",
+     "note": "Around Indianapolis on I-465, then I-70 west."
+    },
+    {
+     "to": "Vandalia",
+     "driver": "austin",
+     "note": "I-70 into Illinois, with the Casey stop on the way."
+    },
+    {
+     "to": "camp",
+     "driver": "jon",
+     "note": "Through St. Louis, then I-44."
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "date": "2027-03-26",
+   "dow": "Fri",
+   "title": "Buc-ee's, the Blue Whale and buffalo country",
+   "from": "Sullivan, MO",
+   "to": "Medicine Park, OK",
+   "tz": null,
+   "phase": "out",
+   "tow_miles": 528,
+   "truck_miles": 0,
+   "drive_hours": 7.92,
+   "clock_change": null,
+   "odometer_end": 1209,
+   "camp": "medicinepark",
+   "waypoints": [
+    {
+     "name": "Meramec Campground",
+     "lat": 38.2732,
+     "lon": -91.1024
+    },
+    {
+     "name": "Rolla",
+     "lat": 37.95,
+     "lon": -91.77
+    },
+    {
+     "name": "Lebanon",
+     "lat": 37.68,
+     "lon": -92.66
+    },
+    {
+     "name": "Buc-ee's Springfield",
+     "lat": 37.2528,
+     "lon": -93.1808
+    },
+    {
+     "name": "Joplin",
+     "lat": 37.08,
+     "lon": -94.51
+    },
+    {
+     "name": "Miami",
+     "lat": 36.87,
+     "lon": -94.88
+    },
+    {
+     "name": "Vinita",
+     "lat": 36.638,
+     "lon": -95.154
+    },
+    {
+     "name": "Tulsa",
+     "lat": 36.154,
+     "lon": -95.993
+    },
+    {
+     "name": "Stroud",
+     "lat": 35.75,
+     "lon": -96.66
+    },
+    {
+     "name": "Chandler",
+     "lat": 35.7,
+     "lon": -96.88
+    },
+    {
+     "name": "Oklahoma City",
+     "lat": 35.4676,
+     "lon": -97.5164
+    },
+    {
+     "name": "Chickasha",
+     "lat": 35.05,
+     "lon": -97.94
+    },
+    {
+     "name": "Lawton",
+     "lat": 34.6,
+     "lon": -98.39
+    },
+    {
+     "name": "Medicine Park",
+     "lat": 34.7295,
+     "lon": -98.5003
+    }
+   ],
+   "stops": [
+    {
+     "name": "Buc-ee's, Springfield",
+     "lat": 37.2528,
+     "lon": -93.1808,
+     "kind": "stop"
+    },
+    {
+     "name": "Blue Whale of Catoosa — picnic lunch",
+     "lat": 36.1934,
+     "lon": -95.7327,
+     "kind": "food"
+    }
+   ],
+   "schedule": [
+    {
+     "time": "7:45 AM CT",
+     "what": "I-44 west across the Ozarks."
+    },
+    {
+     "time": "10:00 AM",
+     "what": "Buc-ee's in Springfield, Missouri: fuel, coffee and snacks. It's right off I-44 on the east side.",
+     "at": "Buc-ee's, Springfield"
+    },
+    {
+     "time": "1:00 PM",
+     "what": "Blue Whale of Catoosa: picnic beside the big blue whale on Route 66. Free, with tables and restrooms.",
+     "at": "Blue Whale of Catoosa"
+    },
+    {
+     "time": "5:30 PM",
+     "what": "Cabins near Medicine Park. Family photo with Basil. ",
+     "at": "camp"
+    }
+   ],
+   "heads_up": "The longest driving day, about 8 hours. The Oklahoma turnpikes are cashless and bill by plate. Service is thin inside the refuge, so download offline maps tonight.",
+   "meals": {
+    "breakfast": "Hot oatmeal with toppings",
+    "lunch": "Wraps, chips and fruit at the Blue Whale",
+    "dinner": "Pulled pork sandwiches and slaw"
+   },
+   "coffee": {
+    "name": "Buc-ee's",
+    "town": "Springfield, MO",
+    "note": "I-44, east side of town"
+   },
+   "sun": {
+    "sunset": "7:50 PM",
+    "sunrise_next": "7:28 AM",
+    "tzabbr": "CDT",
+    "moon": 17.9
+   },
+   "road": "interstate",
+   "legs": [
+    {
+     "to": "Buc-ee's Springfield",
+     "driver": "austin",
+     "note": "I-44 over the Ozark hills to Buc-ee's."
+    },
+    {
+     "to": "Vinita",
+     "driver": "xavier",
+     "note": "I-44 into Oklahoma. Quick swap at Vinita."
+    },
+    {
+     "to": "Stroud",
+     "driver": "logan",
+     "note": "Lunch at the Blue Whale, then through Tulsa. Quick swap at Stroud."
+    },
+    {
+     "to": "camp",
+     "driver": "jon",
+     "note": "Oklahoma City, then south to Lawton and the cabins."
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "date": "2027-03-27",
+   "dow": "Sat",
+   "title": "Bison morning, then west to Roswell",
+   "from": "Medicine Park, OK",
+   "to": "Roswell, NM",
+   "tz": null,
+   "phase": "out",
+   "tow_miles": 400,
+   "truck_miles": 0,
+   "drive_hours": 6.67,
+   "clock_change": "+1 h (Mountain)",
+   "odometer_end": 1609,
+   "camp": "roswell",
+   "waypoints": [
+    {
+     "name": "Medicine Park",
+     "lat": 34.7295,
+     "lon": -98.5003
+    },
+    {
+     "name": "Refuge visitor center",
+     "lat": 34.7323,
+     "lon": -98.7135
+    },
+    {
+     "name": "Cache",
+     "lat": 34.63,
+     "lon": -98.63
+    },
+    {
+     "name": "Snyder",
+     "lat": 34.66,
+     "lon": -98.95
+    },
+    {
+     "name": "Altus",
+     "lat": 34.638,
+     "lon": -99.334
+    },
+    {
+     "name": "Memphis",
+     "lat": 34.7248,
+     "lon": -100.534
+    },
+    {
+     "name": "Plainview",
+     "lat": 34.1848,
+     "lon": -101.7068
+    },
+    {
+     "name": "Muleshoe",
+     "lat": 34.2262,
+     "lon": -102.7238
+    },
+    {
+     "name": "Clovis",
+     "lat": 34.4048,
+     "lon": -103.2052
+    },
+    {
+     "name": "Portales",
+     "lat": 34.1862,
+     "lon": -103.3344
+    },
+    {
+     "name": "Roswell",
+     "lat": 33.3943,
+     "lon": -104.523
+    }
+   ],
+   "stops": [
+    {
+     "name": "Mount Scott & Prairie Dog Town",
+     "lat": 34.744,
+     "lon": -98.53,
+     "kind": "nature"
+    },
+    {
+     "name": "Memphis, Texas — lunch and fuel",
+     "lat": 34.7248,
+     "lon": -100.534,
+     "kind": "food"
+    }
+   ],
+   "schedule": [
+    {
+     "time": "8:15 AM CT",
+     "what": "Coffee at Cobblescones in Medicine Park, then into the wildlife refuge."
+    },
+    {
+     "time": "8:45 AM",
+     "what": "Mount Scott summit road, then Prairie Dog Town. Watch for bison and longhorns.",
+     "at": "Mount Scott & Prairie Dog Town"
+    },
+    {
+     "time": "11:00 AM",
+     "what": "Leave the refuge and head west through Altus."
+    },
+    {
+     "time": "1:10 PM",
+     "what": "Memphis, Texas: fuel and a tailgate lunch.",
+     "at": "Memphis"
+    },
+    {
+     "time": "4:00 PM MT",
+     "what": "Clovis: fuel and stretch. You gained an hour at the New Mexico line.",
+     "at": "Clovis"
+    },
+    {
+     "time": "6:00 PM",
+     "what": "Roswell. Family photo with Basil. Little green men and a green plant.",
+     "at": "camp"
+    }
+   ],
+   "heads_up": "Be rolling out of the refuge by 11. Spring wind is the big hazard on the Texas plains, so slow down in crosswinds and blowing dust.",
+   "meals": {
+    "breakfast": "Breakfast sandwiches at the cabin",
+    "lunch": "Tailgate sandwiches in Memphis, Texas",
+    "dinner": "Dinner out in Roswell"
+   },
+   "coffee": {
+    "name": "Cobblescones Coffee & Pastry",
+    "town": "Medicine Park, OK",
+    "note": "opens 7 AM"
+   },
+   "sun": {
+    "sunset": "7:14 PM",
+    "sunrise_next": "6:51 AM",
+    "tzabbr": "MDT",
+    "moon": 18.9
+   },
+   "road": "two_lane",
+   "legs": [
+    {
+     "to": "Cache",
+     "driver": "jon",
+     "note": "The refuge roads and Mount Scott, with bison about."
+    },
+    {
+     "to": "Memphis",
+     "driver": "logan",
+     "note": "US-62 through Altus into Texas."
+    },
+    {
+     "to": "Muleshoe",
+     "driver": "austin",
+     "note": "Two-lane across the plains. Jon takes it if it gets gusty."
+    },
+    {
+     "to": "camp",
+     "driver": "xavier",
+     "note": "Clovis, then US-70 to Roswell."
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "date": "2027-03-28",
+   "dow": "Sun",
+   "title": "Easter Sunday: sledding White Sands",
+   "from": "Roswell, NM",
+   "to": "Silver City, NM",
+   "tz": null,
+   "phase": "sw",
+   "tow_miles": 306,
+   "truck_miles": 16,
+   "drive_hours": 5.2,
+   "clock_change": null,
+   "odometer_end": 1931,
+   "camp": "silvercitykoa",
+   "waypoints": [
+    {
+     "name": "Roswell",
+     "lat": 33.3943,
+     "lon": -104.523
+    },
+    {
+     "name": "Ruidoso Downs",
+     "lat": 33.329,
+     "lon": -105.605
+    },
+    {
+     "name": "Tularosa",
+     "lat": 33.074,
+     "lon": -106.0186
+    },
+    {
+     "name": "PistachioLand",
+     "lat": 32.9962,
+     "lon": -105.9896
+    },
+    {
+     "name": "Alamogordo",
+     "lat": 32.8995,
+     "lon": -105.96
+    },
+    {
+     "name": "White Sands VC",
+     "lat": 32.7797,
+     "lon": -106.1717
+    },
+    {
+     "name": "San Augustin Pass",
+     "lat": 32.43,
+     "lon": -106.56
+    },
+    {
+     "name": "Las Cruces",
+     "lat": 32.3199,
+     "lon": -106.7637
+    },
+    {
+     "name": "Deming",
+     "lat": 32.2687,
+     "lon": -107.7586
+    },
+    {
+     "name": "Bayard",
+     "lat": 32.7617,
+     "lon": -108.1306
+    },
+    {
+     "name": "Silver City KOA",
+     "lat": 32.7782,
+     "lon": -108.191
+    }
+   ],
+   "stops": [
+    {
+     "name": "World's Largest Pistachio",
+     "lat": 32.9962,
+     "lon": -105.9896,
+     "kind": "view"
+    },
+    {
+     "name": "White Sands — dune sledding and picnic",
+     "lat": 32.818,
+     "lon": -106.27,
+     "kind": "nature"
+    }
+   ],
+   "schedule": [
+    {
+     "time": "7:30 AM MT",
+     "what": "Easter baskets and breakfast."
+    },
+    {
+     "time": "8:30 AM",
+     "what": "US-70 west through the mountains by Ruidoso."
+    },
+    {
+     "time": "10:35 AM",
+     "what": "World's Largest Pistachio at PistachioLand, for the photo. The shop may be closed for Easter.",
+     "at": "World's Largest Pistachio"
+    },
+    {
+     "time": "11:15 AM",
+     "what": "White Sands National Park: buy sleds and wax at the gift shop, then sled the big dunes along Dunes Drive and have an Easter picnic.",
+     "at": "White Sands"
+    },
+    {
+     "time": "1:45 PM",
+     "what": "Back on US-70 over San Augustin Pass to Las Cruces (fuel), then I-10 to Deming."
+    },
+    {
+     "time": "5:00 PM",
+     "what": "Silver City KOA for two nights. Family photo with Basil. Unpack and light the campfire.",
+     "at": "camp"
+    }
+   ],
+   "heads_up": "Missile tests can close US-70 or Dunes Drive for a few hours, so check the park's closures page the night before. Fuel up in Roswell in case Easter hours are short. Bring sunglasses, sunscreen and plenty of water for the dunes.",
+   "meals": {
+    "breakfast": "Easter breakfast: cinnamon rolls and eggs",
+    "lunch": "Easter picnic on the dunes: ham sandwiches, eggs, cookies",
+    "dinner": "Chicken fajitas on the Blackstone"
+   },
+   "sun": {
+    "sunset": "7:29 PM",
+    "sunrise_next": "7:04 AM",
+    "tzabbr": "MDT",
+    "moon": 19.7
+   },
+   "road": "mixed",
+   "legs": [
+    {
+     "to": "Ruidoso Downs",
+     "driver": "logan",
+     "note": "US-70 from Roswell up the Hondo Valley."
+    },
+    {
+     "to": "Alamogordo",
+     "driver": "jon",
+     "note": "Mountain grades down to Tularosa and Alamogordo."
+    },
+    {
+     "to": "White Sands VC",
+     "driver": "xavier",
+     "note": "Short, flat run to the park."
+    },
+    {
+     "to": "Las Cruces",
+     "driver": "jon",
+     "note": "San Augustin Pass and city traffic."
+    },
+    {
+     "to": "Deming",
+     "driver": "austin",
+     "note": "I-10 west. Jon takes it if dust is blowing."
+    },
+    {
+     "to": "camp",
+     "driver": "xavier",
+     "note": "US-180 north to Silver City."
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "date": "2027-03-29",
+   "dow": "Mon",
+   "title": "Gemstones, giant rocks and hot springs",
+   "from": "Silver City, NM",
+   "to": "Silver City KOA (2nd night)",
+   "tz": null,
+   "phase": "sw",
+   "tow_miles": 138,
+   "truck_miles": 0,
+   "drive_hours": 2.75,
+   "clock_change": null,
+   "odometer_end": 2069,
+   "camp": "silvercitykoa",
+   "waypoints": [
+    {
+     "name": "Silver City KOA",
+     "lat": 32.7782,
+     "lon": -108.191
+    },
+    {
+     "name": "Deming",
+     "lat": 32.2687,
+     "lon": -107.7586
+    },
+    {
+     "name": "Rockhound SP",
+     "lat": 32.186,
+     "lon": -107.612
+    },
+    {
+     "name": "City of Rocks",
+     "lat": 32.5874,
+     "lon": -107.974
+    },
+    {
+     "name": "Silver City KOA",
+     "lat": 32.7782,
+     "lon": -108.191
+    }
+   ],
+   "stops": [
+    {
+     "name": "Rockhound State Park — gemstone hunting",
+     "lat": 32.186,
+     "lon": -107.612,
+     "kind": "rock"
+    },
+    {
+     "name": "City of Rocks State Park — picnic",
+     "lat": 32.5874,
+     "lon": -107.974,
+     "kind": "rock"
+    },
+    {
+     "name": "Faywood Hot Springs — evening soak",
+     "lat": 32.5605,
+     "lon": -107.984,
+     "kind": "view"
+    }
+   ],
+   "schedule": [
+    {
+     "time": "8:30 AM MT",
+     "what": "Slow breakfast at the cabins."
+    },
+    {
+     "time": "9:30 AM",
+     "what": "US-180 south to Deming."
+    },
+    {
+     "time": "10:50 AM",
+     "what": "Rockhound State Park: up to 15 lb of rocks each. Bring bags and a small hand tool.",
+     "at": "Rockhound State Park"
+    },
+    {
+     "time": "1:45 PM",
+     "what": "City of Rocks State Park: picnic, then scramble around the 40-ft volcanic spires.",
+     "at": "City of Rocks State Park"
+    },
+    {
+     "time": "4:45 PM",
+     "what": "Early, simple dinner on the picnic tables."
+    },
+    {
+     "time": "6:00 PM",
+     "what": "Faywood Hot Springs: family soak in a reserved private pool.",
+     "at": "Faywood Hot Springs"
+    },
+    {
+     "time": "8:15 PM",
+     "what": "Back to the cabins. Stargazing: the moon is not up until after 2 AM.",
+     "at": "camp"
+    }
+   ],
+   "heads_up": "Book the Faywood private pool ahead and ask about the group pool for 8. Faywood has clothing-optional areas, so ask which pools to avoid with the kids.",
+   "meals": {
+    "breakfast": "Pancakes, eggs and bacon",
+    "lunch": "Picnic at City of Rocks",
+    "dinner": "Early Blackstone dinner at City of Rocks: Philly cheesesteaks"
+   },
+   "sun": {
+    "sunset": "7:30 PM",
+    "sunrise_next": "7:03 AM",
+    "tzabbr": "MDT",
+    "moon": 20.6
+   },
+   "road": "two_lane",
+   "legs": [
+    {
+     "to": "Rockhound SP",
+     "driver": "austin",
+     "note": "US-180 to Deming, then the state road to Rockhound."
+    },
+    {
+     "to": "City of Rocks",
+     "driver": "xavier",
+     "note": "Back through Deming and up US-180."
+    },
+    {
+     "to": "camp",
+     "driver": "jon",
+     "note": "After the hot springs, in the dark. Watch for deer."
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "date": "2027-03-30",
+   "dow": "Tue",
+   "title": "Easy drive into Arizona",
+   "from": "Silver City, NM",
+   "to": "Willcox, AZ",
+   "tz": null,
+   "phase": "sw",
+   "tow_miles": 124,
+   "truck_miles": 0,
+   "drive_hours": 2.08,
+   "clock_change": "+1 h (Arizona)",
+   "odometer_end": 2193,
+   "camp": "willcoxkoa",
+   "waypoints": [
+    {
+     "name": "Silver City KOA",
+     "lat": 32.7782,
+     "lon": -108.191
+    },
+    {
+     "name": "Silver City",
+     "lat": 32.7701,
+     "lon": -108.2803
+    },
+    {
+     "name": "Lordsburg",
+     "lat": 32.35,
+     "lon": -108.71
+    },
+    {
+     "name": "San Simon",
+     "lat": 32.27,
+     "lon": -109.22
+    },
+    {
+     "name": "Bowie",
+     "lat": 32.32,
+     "lon": -109.49
+    },
+    {
+     "name": "Willcox east exit",
+     "lat": 32.255,
+     "lon": -109.8
+    },
+    {
+     "name": "Willcox KOA",
+     "lat": 32.268,
+     "lon": -109.846
+    }
+   ],
+   "stops": [],
+   "schedule": [
+    {
+     "time": "10:00 AM MT",
+     "what": "Relaxed breakfast, then NM-90 to Lordsburg and I-10 west."
+    },
+    {
+     "time": "11:20 AM AZ",
+     "what": "Willcox. Family photo with Basil. Arizona is an hour behind New Mexico. If the cabins are not ready, have lunch and swim first.",
+     "at": "camp"
+    },
+    {
+     "time": "1:00 PM",
+     "what": "Coffee at Dos Cabezas Coffee Co. and a grocery restock at the Safeway on N Bisbee Ave."
+    },
+    {
+     "time": "Afternoon",
+     "what": "Pool, hot tub, laundry, card games and nothing on the schedule."
+    },
+    {
+     "time": "6:00 PM",
+     "what": "Hibachi night on the Blackstone. Sunset is at 6:37."
+    }
+   ],
+   "heads_up": "Dust storms can blow up fast on I-10 near Lordsburg and San Simon. If you see one, pull well off the road and wait.",
+   "meals": {
+    "breakfast": "Hash browns, eggs and sausage",
+    "lunch": "Quesadillas on the Blackstone",
+    "dinner": "Hibachi night: chicken, shrimp and fried rice"
+   },
+   "coffee": {
+    "name": "Dos Cabezas Coffee Co.",
+    "town": "Willcox, AZ",
+    "note": "S Haskell Ave, downtown"
+   },
+   "sun": {
+    "sunset": "6:37 PM",
+    "sunrise_next": "6:09 AM",
+    "tzabbr": "MST",
+    "moon": 21.4
+   },
+   "road": "mixed",
+   "legs": [
+    {
+     "to": "Lordsburg",
+     "driver": "austin",
+     "note": "NM-90 down to I-10."
+    },
+    {
+     "to": "camp",
+     "driver": "logan",
+     "note": "I-10 into Arizona. Jon takes it if dust is blowing."
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "date": "2027-03-31",
+   "dow": "Wed",
+   "title": "Chiricahua: the Wonderland of Rocks",
+   "from": "Willcox, AZ",
+   "to": "Willcox, AZ (2nd night)",
+   "tz": null,
+   "phase": "sw",
+   "tow_miles": 0,
+   "truck_miles": 95,
+   "drive_hours": 2.25,
+   "clock_change": null,
+   "odometer_end": 2288,
+   "camp": "willcoxkoa",
+   "waypoints": [
+    {
+     "name": "Willcox KOA",
+     "lat": 32.268,
+     "lon": -109.846
+    },
+    {
+     "name": "Willcox KOA",
+     "lat": 32.268,
+     "lon": -109.846
+    }
+   ],
+   "stops": [
+    {
+     "name": "Chiricahua NP — Echo Canyon Loop",
+     "lat": 32.0127,
+     "lon": -109.3247,
+     "kind": "nature"
+    },
+    {
+     "name": "Massai Point",
+     "lat": 32.0158,
+     "lon": -109.3176,
+     "kind": "view"
+    }
+   ],
+   "schedule": [
+    {
+     "time": "8:30 AM AZ",
+     "what": "Leisurely breakfast, then pack lunch and water. Nothing is for sale in the park."
+    },
+    {
+     "time": "9:30 AM",
+     "what": "Coffee at Desert Brew, then 45 minutes south on AZ-186."
+    },
+    {
+     "time": "10:45 AM",
+     "what": "Massai Point: the whole Wonderland of Rocks from the top of the 8-mile scenic drive.",
+     "at": "Massai Point"
+    },
+    {
+     "time": "11:15 AM",
+     "what": "Echo Canyon Loop (3.3 miles) if everyone has the energy, or a shorter walk around Massai Point.",
+     "at": "Chiricahua NP"
+    },
+    {
+     "time": "1:30 PM",
+     "what": "Picnic lunch."
+    },
+    {
+     "time": "4:00 PM",
+     "what": "Back to the cabins: pool, hot tub and street tacos. Fuel up and pack for an early start."
+    }
+   ],
+   "heads_up": "The Echo Canyon lot fills fast in March; if it is full, start from Massai Point. Tomorrow leaves at 7, so pack the cars tonight.",
+   "meals": {
+    "breakfast": "Pancakes and bacon",
+    "lunch": "Trail picnic at Chiricahua",
+    "dinner": "Street tacos on the Blackstone"
+   },
+   "coffee": {
+    "name": "Desert Brew",
+    "town": "Willcox, AZ",
+    "note": "N Haskell Ave drive-thru, in the truck"
+   },
+   "sun": {
+    "sunset": "6:38 PM",
+    "sunrise_next": "6:07 AM",
+    "tzabbr": "MST",
+    "moon": 22.3
+   },
+   "road": "two_lane",
+   "legs": []
+  },
+  {
+   "day": 9,
+   "date": "2027-04-01",
+   "dow": "Thu",
+   "title": "Salt River Canyon to the Petrified Forest",
+   "from": "Willcox, AZ",
+   "to": "Gallup, NM",
+   "tz": null,
+   "phase": "sw",
+   "tow_miles": 369,
+   "truck_miles": 0,
+   "drive_hours": 6.58,
+   "clock_change": "−1 h (Mountain)",
+   "odometer_end": 2657,
+   "camp": "usarvpark",
+   "waypoints": [
+    {
+     "name": "Willcox KOA",
+     "lat": 32.268,
+     "lon": -109.846
+    },
+    {
+     "name": "US-191 exit",
+     "lat": 32.305,
+     "lon": -109.675
+    },
+    {
+     "name": "Swift Trail Jct",
+     "lat": 32.73,
+     "lon": -109.71
+    },
+    {
+     "name": "Safford",
+     "lat": 32.834,
+     "lon": -109.708
+    },
+    {
+     "name": "Pima",
+     "lat": 32.896,
+     "lon": -109.828
+    },
+    {
+     "name": "Fort Thomas",
+     "lat": 33.033,
+     "lon": -109.97
+    },
+    {
+     "name": "Bylas",
+     "lat": 33.13,
+     "lon": -110.12
+    },
+    {
+     "name": "Peridot",
+     "lat": 33.31,
+     "lon": -110.45
+    },
+    {
+     "name": "Globe",
+     "lat": 33.394,
+     "lon": -110.787
+    },
+    {
+     "name": "Seneca",
+     "lat": 33.75,
+     "lon": -110.5
+    },
+    {
+     "name": "Salt River Canyon",
+     "lat": 33.798,
+     "lon": -110.499
+    },
+    {
+     "name": "Carrizo",
+     "lat": 33.98,
+     "lon": -110.33
+    },
+    {
+     "name": "Show Low",
+     "lat": 34.254,
+     "lon": -110.03
+    },
+    {
+     "name": "Snowflake",
+     "lat": 34.513,
+     "lon": -110.078
+    },
+    {
+     "name": "Holbrook",
+     "lat": 34.902,
+     "lon": -110.158
+    },
+    {
+     "name": "Rainbow Forest",
+     "lat": 34.8136,
+     "lon": -109.8653
+    },
+    {
+     "name": "Crystal Forest",
+     "lat": 34.86,
+     "lon": -109.79
+    },
+    {
+     "name": "Blue Mesa",
+     "lat": 34.94,
+     "lon": -109.77
+    },
+    {
+     "name": "Painted Desert VC",
+     "lat": 35.066,
+     "lon": -109.781
+    },
+    {
+     "name": "Lupton",
+     "lat": 35.35,
+     "lon": -109.05
+    },
+    {
+     "name": "Gallup West",
+     "lat": 35.5074,
+     "lon": -108.8117
+    }
+   ],
+   "stops": [
+    {
+     "name": "Salt River Canyon overlook",
+     "lat": 33.798,
+     "lon": -110.499,
+     "kind": "view"
+    },
+    {
+     "name": "Rainbow Forest Museum — picnic lunch",
+     "lat": 34.8136,
+     "lon": -109.8653,
+     "kind": "food"
+    },
+    {
+     "name": "Petrified Forest — Giant Logs, Crystal Forest, Blue Mesa",
+     "lat": 34.86,
+     "lon": -109.79,
+     "kind": "rock"
+    },
+    {
+     "name": "Painted Desert overlooks",
+     "lat": 35.066,
+     "lon": -109.781,
+     "kind": "view"
+    }
+   ],
+   "schedule": [
+    {
+     "time": "7:00 AM AZ",
+     "what": "The one early start of the trip: US-191 to Safford, then US-70 to Globe."
+    },
+    {
+     "time": "9:15 AM",
+     "what": "Globe: fuel and coffee at Copper Bean on E Ash St.",
+     "at": "Globe"
+    },
+    {
+     "time": "10:15 AM",
+     "what": "Salt River Canyon: pull off by the bridge for the view.",
+     "at": "Salt River Canyon"
+    },
+    {
+     "time": "12:35 PM",
+     "what": "Petrified Forest, south entrance: picnic at the covered tables by the Rainbow Forest Museum, then Giant Logs, Blue Mesa and the Painted Desert on the way north.",
+     "at": "Rainbow Forest Museum"
+    },
+    {
+     "time": "3:50 PM",
+     "what": "Out the north end and I-40 east. You lose an hour at the New Mexico line."
+    },
+    {
+     "time": "6:00 PM MT",
+     "what": "USA RV Park, Gallup. Family photo with Basil. ",
+     "at": "camp"
+    }
+   ],
+   "heads_up": "Leave by 7 or you'll be setting up after dark. Never take petrified wood from the park. If you want to hunt or buy some, use a private rock shop or ranch near Holbrook, and only if you're ahead of schedule. It gets cold tonight, so Basil sleeps inside.",
+   "meals": {
+    "breakfast": "Breakfast burritos in the car",
+    "lunch": "Picnic at the Rainbow Forest tables",
+    "dinner": "Chili and grilled cheese on the Blackstone"
+   },
+   "coffee": {
+    "name": "Copper Bean Coffee",
+    "town": "Globe, AZ",
+    "note": "E Ash St, on US-60/70 coming into town"
+   },
+   "sun": {
+    "sunset": "7:36 PM",
+    "sunrise_next": "7:00 AM",
+    "tzabbr": "MDT",
+    "moon": 23.1
+   },
+   "road": "two_lane",
+   "legs": [
+    {
+     "to": "Safford",
+     "driver": "xavier",
+     "note": "US-191 north."
+    },
+    {
+     "to": "Globe",
+     "driver": "logan",
+     "note": "US-70 across the San Carlos Apache Reservation."
+    },
+    {
+     "to": "Show Low",
+     "driver": "jon",
+     "note": "Salt River Canyon switchbacks, down and back up."
+    },
+    {
+     "to": "Rainbow Forest",
+     "driver": "xavier",
+     "note": "Through Snowflake and Holbrook to the park."
+    },
+    {
+     "to": "camp",
+     "driver": "austin",
+     "note": "The park road with photo stops, then I-40 east."
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "date": "2027-04-02",
+   "dow": "Fri",
+   "title": "Route 66 to the bottom of Palo Duro Canyon",
+   "from": "Gallup, NM",
+   "to": "Palo Duro Canyon, TX",
+   "tz": null,
+   "phase": "home",
+   "tow_miles": 455,
+   "truck_miles": 0,
+   "drive_hours": 6.75,
+   "clock_change": "−1 h (Central)",
+   "odometer_end": 3112,
+   "camp": "cowcamp",
+   "waypoints": [
+    {
+     "name": "Gallup West",
+     "lat": 35.5074,
+     "lon": -108.8117
+    },
+    {
+     "name": "Gallup",
+     "lat": 35.528,
+     "lon": -108.742
+    },
+    {
+     "name": "Thoreau",
+     "lat": 35.4,
+     "lon": -108.22
+    },
+    {
+     "name": "Laguna",
+     "lat": 35.04,
+     "lon": -107.39
+    },
+    {
+     "name": "Albuquerque",
+     "lat": 35.084,
+     "lon": -106.65
+    },
+    {
+     "name": "Clines Corners",
+     "lat": 35.01,
+     "lon": -105.67
+    },
+    {
+     "name": "Santa Rosa",
+     "lat": 34.938,
+     "lon": -104.682
+    },
+    {
+     "name": "Tucumcari",
+     "lat": 35.1717,
+     "lon": -103.725
+    },
+    {
+     "name": "Adrian",
+     "lat": 35.274,
+     "lon": -102.668
+    },
+    {
+     "name": "Vega",
+     "lat": 35.243,
+     "lon": -102.428
+    },
+    {
+     "name": "Amarillo West",
+     "lat": 35.187,
+     "lon": -101.987
+    },
+    {
+     "name": "Canyon",
+     "lat": 34.9803,
+     "lon": -101.9188
+    },
+    {
+     "name": "Palo Duro gate",
+     "lat": 34.9846,
+     "lon": -101.702
+    },
+    {
+     "name": "Cow Camp",
+     "lat": 34.9354,
+     "lon": -101.6386
+    }
+   ],
+   "stops": [
+    {
+     "name": "Blue Hole, Santa Rosa — picnic lunch",
+     "lat": 34.9406,
+     "lon": -104.673,
+     "kind": "food"
+    }
+   ],
+   "schedule": [
+    {
+     "time": "7:30 AM MT",
+     "what": "I-40 east, old Route 66 country."
+    },
+    {
+     "time": "9:35 AM",
+     "what": "Albuquerque: fuel, coffee at Humble Coffee on Lomas, and groceries for the last three days.",
+     "at": "Albuquerque"
+    },
+    {
+     "time": "12:05 PM",
+     "what": "Blue Hole, Santa Rosa: picnic beside the bright blue spring.",
+     "at": "Blue Hole"
+    },
+    {
+     "time": "1:45 PM",
+     "what": "Tucumcari: fuel and a driver swap.",
+     "at": "Tucumcari"
+    },
+    {
+     "time": "5:20 PM CT",
+     "what": "Palo Duro Canyon: check in, then drive to the canyon floor. Family photo with Basil. ",
+     "at": "camp"
+    },
+    {
+     "time": "6:30 PM",
+     "what": "Outdoor dinner under the canyon walls. Sunset is at 8:08."
+    }
+   ],
+   "heads_up": "Park headquarters closes at 5:30 PM, so call 806-488-2227 from Tucumcari if you're running late. The gate closes at 10. Check for burn bans before planning a campfire.",
+   "meals": {
+    "breakfast": "Breakfast sandwiches",
+    "lunch": "Picnic at Blue Hole",
+    "dinner": "Blackstone steaks on the canyon floor"
+   },
+   "coffee": {
+    "name": "Humble Coffee",
+    "town": "Albuquerque, NM",
+    "note": "Lomas Blvd NE, a few minutes off I-40"
+   },
+   "sun": {
+    "sunset": "8:08 PM",
+    "sunrise_next": "7:31 AM",
+    "tzabbr": "CDT",
+    "moon": 23.9
+   },
+   "road": "interstate",
+   "legs": [
+    {
+     "to": "Albuquerque",
+     "driver": "jon",
+     "note": "The long downhill into Albuquerque and city traffic."
+    },
+    {
+     "to": "Santa Rosa",
+     "driver": "logan",
+     "note": "Up through Tijeras Canyon to lunch."
+    },
+    {
+     "to": "Tucumcari",
+     "driver": "xavier",
+     "note": "I-40 to fuel."
+    },
+    {
+     "to": "Amarillo West",
+     "driver": "austin",
+     "note": "I-40 into Texas."
+    },
+    {
+     "to": "camp",
+     "driver": "jon",
+     "note": "Down I-27 to Canyon, then the steep road to the canyon floor."
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "date": "2027-04-03",
+   "dow": "Sat",
+   "title": "The big push to Missouri",
+   "from": "Palo Duro Canyon, TX",
+   "to": "Joplin, MO",
+   "tz": null,
+   "phase": "home",
+   "tow_miles": 520,
+   "truck_miles": 0,
+   "drive_hours": 7.75,
+   "clock_change": null,
+   "odometer_end": 3632,
+   "camp": "joplinkoa",
+   "waypoints": [
+    {
+     "name": "Cow Camp",
+     "lat": 34.9354,
+     "lon": -101.6386
+    },
+    {
+     "name": "Palo Duro gate",
+     "lat": 34.9846,
+     "lon": -101.702
+    },
+    {
+     "name": "Canyon",
+     "lat": 34.9803,
+     "lon": -101.9188
+    },
+    {
+     "name": "Amarillo",
+     "lat": 35.2,
+     "lon": -101.83
+    },
+    {
+     "name": "Groom",
+     "lat": 35.2,
+     "lon": -101.1
+    },
+    {
+     "name": "Shamrock",
+     "lat": 35.214,
+     "lon": -100.249
+    },
+    {
+     "name": "Elk City",
+     "lat": 35.41,
+     "lon": -99.4
+    },
+    {
+     "name": "Clinton",
+     "lat": 35.515,
+     "lon": -98.967
+    },
+    {
+     "name": "El Reno",
+     "lat": 35.53,
+     "lon": -97.95
+    },
+    {
+     "name": "Oklahoma City",
+     "lat": 35.4676,
+     "lon": -97.5164
+    },
+    {
+     "name": "Stroud",
+     "lat": 35.75,
+     "lon": -96.66
+    },
+    {
+     "name": "Tulsa",
+     "lat": 36.154,
+     "lon": -95.993
+    },
+    {
+     "name": "Vinita",
+     "lat": 36.638,
+     "lon": -95.154
+    },
+    {
+     "name": "Miami",
+     "lat": 36.87,
+     "lon": -94.88
+    },
+    {
+     "name": "Joplin KOA",
+     "lat": 37.0076,
+     "lon": -94.5481
+    }
+   ],
+   "stops": [
+    {
+     "name": "Route 66 Park, Lake Overholser — picnic lunch",
+     "lat": 35.494,
+     "lon": -97.691,
+     "kind": "food"
+    }
+   ],
+   "schedule": [
+    {
+     "time": "8:00 AM CT",
+     "what": "Up and out of the canyon."
+    },
+    {
+     "time": "8:45 AM",
+     "what": "Amarillo: coffee at Palace Coffee on Wolflin Ave, right off I-40.",
+     "at": "Amarillo"
+    },
+    {
+     "time": "11:10 AM",
+     "what": "Elk City: fuel and stretch.",
+     "at": "Elk City"
+    },
+    {
+     "time": "12:50 PM",
+     "what": "Route 66 Park on Lake Overholser: picnic, lookout tower and playground.",
+     "at": "Route 66 Park"
+    },
+    {
+     "time": "5:30 PM",
+     "what": "Joplin KOA. Family photo with Basil. ",
+     "at": "camp"
+    }
+   ],
+   "heads_up": "About 7¾ hours of driving. At Route 66 Park the tables are in one rentable pavilion, so keep the camp chairs handy.",
+   "meals": {
+    "breakfast": "Bagels, fruit and yogurt",
+    "lunch": "Wraps at Route 66 Park",
+    "dinner": "Blackstone burgers, or dinner out in Joplin"
+   },
+   "coffee": {
+    "name": "Palace Coffee",
+    "town": "Amarillo, TX",
+    "note": "Wolflin Ave, right off I-40"
+   },
+   "sun": {
+    "sunset": "7:42 PM",
+    "sunrise_next": "6:59 AM",
+    "tzabbr": "CDT",
+    "moon": 24.8
+   },
+   "road": "interstate",
+   "legs": [
+    {
+     "to": "Amarillo",
+     "driver": "jon",
+     "note": "The canyon road, then I-27."
+    },
+    {
+     "to": "Elk City",
+     "driver": "austin",
+     "note": "I-40 across the Panhandle."
+    },
+    {
+     "to": "Route 66 Park",
+     "driver": "logan",
+     "note": "I-40 to the lake, west of Oklahoma City."
+    },
+    {
+     "to": "Stroud",
+     "driver": "jon",
+     "note": "Across Oklahoma City to the turnpike."
+    },
+    {
+     "to": "Vinita",
+     "driver": "logan",
+     "note": "Turner Turnpike and Tulsa. Quick swap at Vinita."
+    },
+    {
+     "to": "camp",
+     "driver": "xavier",
+     "note": "Will Rogers Turnpike to Joplin."
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "date": "2027-04-04",
+   "dow": "Sun",
+   "title": "Last campground night",
+   "from": "Joplin, MO",
+   "to": "Terre Haute, IN",
+   "tz": null,
+   "phase": "home",
+   "tow_miles": 439,
+   "truck_miles": 0,
+   "drive_hours": 6.67,
+   "clock_change": "−1 h (Eastern)",
+   "odometer_end": 4071,
+   "camp": "terrehaute",
+   "waypoints": [
+    {
+     "name": "Joplin KOA",
+     "lat": 37.0076,
+     "lon": -94.5481
+    },
+    {
+     "name": "Springfield",
+     "lat": 37.21,
+     "lon": -93.29
+    },
+    {
+     "name": "Lebanon",
+     "lat": 37.68,
+     "lon": -92.66
+    },
+    {
+     "name": "Rolla",
+     "lat": 37.95,
+     "lon": -91.77
+    },
+    {
+     "name": "Sullivan",
+     "lat": 38.21,
+     "lon": -91.16
+    },
+    {
+     "name": "Pacific",
+     "lat": 38.48,
+     "lon": -90.74
+    },
+    {
+     "name": "St. Louis",
+     "lat": 38.627,
+     "lon": -90.1994
+    },
+    {
+     "name": "Vandalia",
+     "lat": 38.96,
+     "lon": -89.09
+    },
+    {
+     "name": "Effingham",
+     "lat": 39.12,
+     "lon": -88.5434
+    },
+    {
+     "name": "Terre Haute Campground",
+     "lat": 39.4264,
+     "lon": -87.3264
+    }
+   ],
+   "stops": [
+    {
+     "name": "Maramec Spring Park — picnic lunch",
+     "lat": 37.9551,
+     "lon": -91.5314,
+     "kind": "food"
+    }
+   ],
+   "schedule": [
+    {
+     "time": "8:00 AM CT",
+     "what": "I-44 east through the Ozarks."
+    },
+    {
+     "time": "9:10 AM",
+     "what": "Springfield: coffee at Echelon Coffee, I-44 exit 80. Check its Sunday hours.",
+     "at": "Springfield"
+    },
+    {
+     "time": "11:20 AM",
+     "what": "Maramec Spring Park, 6 miles south of St. James: picnic by the spring.",
+     "at": "Maramec Spring Park"
+    },
+    {
+     "time": "1:55 PM",
+     "what": "Through St. Louis and back over the Mississippi.",
+     "at": "St. Louis"
+    },
+    {
+     "time": "3:35 PM",
+     "what": "Effingham: fuel.",
+     "at": "Effingham"
+    },
+    {
+     "time": "5:45 PM ET",
+     "what": "Terre Haute. Family photo with Basil. One last family campground dinner and campfire.",
+     "at": "camp"
+    }
+   ],
+   "heads_up": "You lose an hour at the Indiana line. Maramec Spring charges about $5 a car.",
+   "meals": {
+    "breakfast": "French toast and bacon",
+    "lunch": "Picnic at Maramec Spring Park",
+    "dinner": "Sunday dinner: ham, cheesy potatoes, rolls, then s'mores"
+   },
+   "coffee": {
+    "name": "Echelon Coffee",
+    "town": "Springfield, MO",
+    "note": "I-44 exit 80; check Sunday hours (Starbucks at Kansas Expy and I-44 is the backup)"
+   },
+   "sun": {
+    "sunset": "8:15 PM",
+    "sunrise_next": "7:27 AM",
+    "tzabbr": "EDT",
+    "moon": 25.7
+   },
+   "road": "interstate",
+   "legs": [
+    {
+     "to": "Springfield",
+     "driver": "xavier",
+     "note": "I-44 to coffee."
+    },
+    {
+     "to": "Maramec Spring Park",
+     "driver": "logan",
+     "note": "I-44 through the Ozarks to lunch."
+    },
+    {
+     "to": "Pacific",
+     "driver": "austin",
+     "note": "Back to I-44. Quick swap at Pacific, before St. Louis."
+    },
+    {
+     "to": "Effingham",
+     "driver": "jon",
+     "note": "Through St. Louis, then I-70."
+    },
+    {
+     "to": "camp",
+     "driver": "xavier",
+     "note": "I-70 into Indiana."
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "date": "2027-04-05",
+   "dow": "Mon",
+   "title": "Home!",
+   "from": "Terre Haute, IN",
+   "to": "Caro, MI",
+   "tz": null,
+   "phase": "home",
+   "tow_miles": 437,
+   "truck_miles": 0,
+   "drive_hours": 6.75,
+   "clock_change": null,
+   "odometer_end": 4508,
+   "camp": null,
+   "waypoints": [
+    {
+     "name": "Terre Haute Campground",
+     "lat": 39.4264,
+     "lon": -87.3264
+    },
+    {
+     "name": "Indianapolis",
+     "lat": 39.7684,
+     "lon": -86.1581
+    },
+    {
+     "name": "Marion",
+     "lat": 40.558,
+     "lon": -85.659
+    },
+    {
+     "name": "Fort Wayne",
+     "lat": 41.0793,
+     "lon": -85.1394
+    },
+    {
+     "name": "Coldwater",
+     "lat": 41.94,
+     "lon": -85.0
+    },
+    {
+     "name": "Marshall",
+     "lat": 42.272,
+     "lon": -84.963
+    },
+    {
+     "name": "Lansing",
+     "lat": 42.7325,
+     "lon": -84.5555
+    },
+    {
+     "name": "Flint",
+     "lat": 43.0125,
+     "lon": -83.6875
+    },
+    {
+     "name": "Caro",
+     "lat": 43.491,
+     "lon": -83.397
+    }
+   ],
+   "stops": [
+    {
+     "name": "Pokagon State Park — lunch by Lake James",
+     "lat": 41.7139,
+     "lon": -85.0253,
+     "kind": "food"
+    }
+   ],
+   "schedule": [
+    {
+     "time": "8:00 AM ET",
+     "what": "I-70 east toward Indianapolis."
+    },
+    {
+     "time": "9:15 AM",
+     "what": "Indianapolis: around on I-465 to I-69 north.",
+     "at": "Indianapolis"
+    },
+    {
+     "time": "11:15 AM",
+     "what": "Fort Wayne: fuel, plus coffee at Conjure Coffee on W Jefferson Blvd (I-69 exit 302).",
+     "at": "Fort Wayne"
+    },
+    {
+     "time": "12:20 PM",
+     "what": "Pokagon State Park: lunch by Lake James.",
+     "at": "Pokagon State Park"
+    },
+    {
+     "time": "4:30 PM",
+     "what": "Home in Caro. One last photo with Basil.",
+     "at": "Caro"
+    }
+   ],
+   "heads_up": "Pokagon charges a gate fee for out-of-state vehicles, about $16 each. Lunch is optional, so skip it if everyone wants to get home.",
+   "meals": {
+    "breakfast": "Breakfast sandwiches and the last of the fruit",
+    "lunch": "Last of the sandwich supplies at Pokagon",
+    "dinner": "Home!"
+   },
+   "coffee": {
+    "name": "Conjure Coffee",
+    "town": "Fort Wayne, IN",
+    "note": "W Jefferson Blvd, I-69 exit 302"
+   },
+   "sun": {
+    "moon": 26.6
+   },
+   "road": "interstate",
+   "legs": [
+    {
+     "to": "Indianapolis",
+     "driver": "logan",
+     "note": "I-70 east. Swap on the west side, before I-465."
+    },
+    {
+     "to": "Fort Wayne",
+     "driver": "jon",
+     "note": "I-465, then I-69 north."
+    },
+    {
+     "to": "Pokagon State Park",
+     "driver": "austin",
+     "note": "I-69 to lunch."
+    },
+    {
+     "to": "Lansing",
+     "driver": "xavier",
+     "note": "I-69 into Michigan. Quick swap near Lansing."
+    },
+    {
+     "to": "camp",
+     "driver": "jon",
+     "note": "Through Flint and up M-15 to home."
+    }
+   ]
+  }
+ ],
+ "notes_for_app": "vehicle 'cabin' = no camper: the app says cabin and driving instead of camp and towing. tow_miles is the day's main route in miles. Itinerary link removed until that page matches this plan."
 }
